@@ -1,0 +1,12 @@
+pc_user_name: "orne" #PCのUser名（home/ここにくるやつ）
+
+ws_name: "sim_nav_ws" #このwsの名前
+
+speed: "0.4" #ロボットの並進速度[m/s]（ナビゲーションは0.4くらいが限界）
+
+mode: "auto_normal" #将来的にデータ収集モードを増やす用（今は関係ないがコメントアウトはしないこと）
+
+
+#学習するスクリプトには影響しないが、テスト時と解析時には合わせる必要あり
+# learning_method: "default" #通常の学習
+learning_method: "surprise"  #今井の提案手法
