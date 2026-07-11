@@ -9,7 +9,6 @@ __pycache__/
 challenge_ws/src/icart
 challenge_ws/src/timed_roslaunch
 challenge_ws/src/navigation
-challenge_ws/src/nav_cloning
 challenge_ws/src/ypspur_ros
 challenge_ws/src/urg_node
 challenge_ws/src/ypspur
@@ -22,7 +21,6 @@ sim_nav_ws/src/turtlebot3_gazebo_plugin
 sim_tel_ws/src/timed_roslaunch
 sim_tel_ws/src/turtlebot3
 sim_tel_ws/src/real_tsudanuma2-3_sim
-sim_tel_ws/src/nav_cloning
 sim_tel_ws/src/turtlebot3_msgs
 sim_tel_ws/src/turtlebot3_gazebo_plugin
 sim_tel_ws/src/turtlebot3_simulations
@@ -32,3 +30,5 @@ sim_nav_ws/src/turtlebot3_simulations
 # large datasets, not source
 challenge_ws/fast_neural_style/data_256_192/
 challenge_ws/fast_neural_style/data_npy/
+challenge_ws/src/nav_cloning/data/
+sim_tel_ws/src/nav_cloning/data/

@@ -1,0 +1,11 @@
+pc_user_name: "orne"
+
+ws_name: "sim_tel_ws"
+
+speed: "0.8"
+
+mode: "teleop_normal"
+
+#学習するスクリプトには影響しないが、テスト時と解析時には合わせる必要あり
+# learning_method: "default"
+learning_method: "surprise"

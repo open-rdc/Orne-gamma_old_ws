@@ -1,0 +1,68 @@
+#----------per_pc_config------------------------------
+pc_user_name: "orne"
+ws_name: "challenge_ws"
+
+#----------collect(test)_fase-------------------------
+speed: "0.8"
+duration: "0.1"
+
+#----------common_config------------------------------
+#２号館３階周り（屋内）
+time: "20260224_14:18:37"
+# time: "２号館３階/20250809_11:38:18（１回目）"
+# time: "２号館３階/20250809_11:48:06（２回目）"
+# time: "２号館３階/20250809_11:57:30（３回目）"
+# time: "２号館３階/20250809_12:06:32（４回目）"
+# time: "２号館３階/20250809_12:15:31（５回目）"
+# time: "２号館３階/20250809_12:25:08（６回目）"
+# time: "２号館３階/20250809_12:35:27（７回目）"
+# time: "２号館３階/20250809_12:44:49（８回目）"
+# time: "２号館３階/20250809_12:53:52（９回目）"
+# time: "２号館３階/20250809_13:09:53（１０回目）"
+
+
+
+# １号館周り（屋外）
+# time: "１号館まわり（屋外）/20250916_08:00:53（１回目）"
+# time: "１号館まわり（屋外）/20250916_08:27:29（２回目）"
+# time: "１号館まわり（屋外）/20250916_17:14:17（３回目）"
+# time: "１号館まわり（屋外）/20250916_17:29:37（４回目）"
+# time: "１号館まわり（屋外）/20250917_16:52:09（５回目）"
+# time: "１号館まわり（屋外）/20250917_17:12:29（６回目）"
+# time: "１号館まわり（屋外）/20250917_17:32:15（７回目）"
+# time: "１号館まわり（屋外）/20250924_16:49:30（８回目）"
+# time: "１号館まわり（屋外）/20250924_17:04:09（９回目）"
+# time: "１号館まわり（屋外）/20250924_17:18:48（１０回目）"
+
+
+
+
+
+
+#----------aug_fase-----------------------------------
+input_aug_dataset_img: "img"
+input_aug_dataset_vel: "vel"
+output_aug_dataset_img: "aug_img"
+output_aug_dataset_vel: "aug_vel"
+
+
+#----------confirm_fase-------------------------------
+input_confirm_dataset_img: "img"
+input_confirm_dataset_vel: "vel"
+# input_confirm_dataset_img: "aug_img"
+# input_confirm_dataset_vel: "aug_vel"
+
+#----------learning_fase------------------------------
+load_dataset_img: "img"
+load_dataset_vel: "vel"
+# load_dataset_img: "aug_img"
+# load_dataset_vel: "aug_vel"
+bin: "5"
+epoch: "100"
+batch_size: "64"
+save_model: "model_gpu.pt"
+# save_model: "model_gpu_aug.pt"
+
+#----------test_fase----------------------------------
+load_model: "model_gpu.pt"
+# load_model: "model_gpu_aug.pt"
