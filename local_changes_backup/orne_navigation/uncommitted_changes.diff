@@ -1,0 +1,31 @@
+diff --git a/orne_bringup/launch/includes/urg.launch b/orne_bringup/launch/includes/urg.launch
+index e729ac2..a607d4f 100644
+--- a/orne_bringup/launch/includes/urg.launch
++++ b/orne_bringup/launch/includes/urg.launch
+@@ -10,7 +10,7 @@
+     <param name="ip_address" value=""/>
+     <param name="serial_port" value="/dev/ttyACM0"/>
+     <param name="serial_baud" value="115200"/>
+-    <param name="frame_id" value="laser"/>
++    <param name="frame_id" value="hokuyo_link"/>
+     <param name="calibrate_time" value="true"/>
+     <param name="publish_intensity" value="false"/>
+     <param name="publish_multiecho" value="false"/>
+diff --git a/orne_bringup/launch/orne_gamma.launch b/orne_bringup/launch/orne_gamma.launch
+index 3dfd2d8..ccd17bc 100644
+--- a/orne_bringup/launch/orne_gamma.launch
++++ b/orne_bringup/launch/orne_gamma.launch
+@@ -11,10 +11,6 @@
+         <arg name="robot_name" value="gamma"/>
+     </include>
+     
+-    <!-- <include file="$(find orne_bringup)/launch/includes/teleop_joy.launch"/> -->
+-    <!-- <include file="$(find orne_bringup)/launch/includes/robot_localization.launch"/> -->
+-    <!-- <include file="$(find orne_bringup)/launch/includes/urg.launch"/> -->
+-    <!-- <include file="$(find orne_bringup)/launch/includes/adis16465.launch"/> -->
+-    <!-- <node pkg="orne_bringup" type="projected_transform_publisher_node" name="projected_transform_publisher" output="$(arg output)">
+-    </node-->
++    <!-- <include file="$(find urg_node)/launch/urg_lidar.launch"/> -->
++
+ </launch>
+\ No newline at end of file

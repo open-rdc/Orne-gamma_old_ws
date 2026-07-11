@@ -1,0 +1,4495 @@
+diff --git a/waypoint_server/config/routes/20220625_tsuda_ch.yaml b/waypoint_server/config/routes/20220625_tsuda_ch.yaml
+deleted file mode 100644
+index 773f6f6..0000000
+--- a/waypoint_server/config/routes/20220625_tsuda_ch.yaml
++++ /dev/null
+@@ -1,86 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 45 
+-    ids:
+-      - 3
+-      - registed_0_1654677517844426346
+-      - registed_0_1654677537510169550
+-      - registed_0_1654677579044214735
+-      - registed_0_1654677617925209392
+-      - registed_0_1654677629207839171
+-      - registed_0_1654677648448225500
+-      - registed_0_1654677659835009143
+-      - registed_0_1654677673907365289
+-      - registed_0_1654677692212912864
+-      - registed_0_1654677703803078328
+-      - registed_0_1654677728318418437
+-      - registed_0_1654678332733196418
+-      - registed_0_1654678354268406692
+-      - registed_0_1654678645149395562
+-      - registed_0_1654678682085549452
+-      - registed_0_1654678766113269134
+-      - registed_0_1654678829967410947
+-      - registed_0_1654678854545217330
+-      - registed_0_1654678871776770209
+-      - registed_0_1654678905214841005
+-      - registed_0_1654678923563628537
+-      - registed_0_1654679091386560710
+-      - registed_0_1654679101563797330
+-      - registed_0_1654679109649270723
+-      - registed_0_1654679148843794156
+-      - registed_0_1654679295584749315
+-      - registed_0_1654679322742326305
+-      - registed_0_1654679339324142985
+-      - registed_0_1654679360050734465
+-      - registed_0_1654679372784500817
+-      - registed_0_1654679394103690754
+-      - registed_0_1654679408482814711
+-      - registed_0_1654679466649837555
+-      - registed_0_1654679473791239070
+-      - registed_0_1654679499612906862
+-      - registed_0_1654679515634512261
+-      - registed_0_1654679541308024516
+-      - registed_0_1654679557543214927
+-      - registed_0_1654679601371606597
+-      - registed_0_1654679614858257698
+-      - registed_0_1654679687394758645
+-      - registed_0_1654679724622743002
+-      - registed_0_1654679737561065550
+-      - registed_0_1654679791750977316
+-      - registed_0_1654679803134053936
+-      - registed_0_1654751630586483021
+-      - registed_0_1654679822231292893
+-      - registed_0_1654679838426043659
+-      - registed_0_1654679980576453040
+-      - registed_0_1654679991160651057
+-      - waypoint51
+-      - registed_0_1654680034885180993
+-      - registed_0_1654680059267252585
+-      - registed_0_1654680091988909947
+-      - registed_0_1654680119611979294
+-      - registed_0_1654680146185245363
+-      - registed_0_1654680196175055549
+-      - registed_0_1654680203859060562
+-      - registed_0_1654680234684587600
+-      - registed_0_1654680248691270905
+-      - registed_0_1654680337089261021
+-      - registed_0_1654680342545707658
+-      - registed_0_1654680364410831108
+-      - registed_0_1654680378944707163
+-      - registed_0_1654680385580796492
+-      - registed_0_1654680400544928216
+-      - registed_0_1654680413192867465
+-      - registed_0_1654680437099194787
+-      - registed_0_1654680680960191935
+-      - registed_0_1654680737700422642
+-      - registed_0_1654680777189899285
+-      - registed_0_1654680797619788822
+-      - registed_0_1654680819130952632
+-      - registed_0_1654680874107441045
+-      - registed_0_1654680880946657412
+-      - registed_0_1654680891866636220
+-      - registed_0_1654680908553594218
+-      - registed_0_1654680942155303578
+-      - registed_0_1654680967425652377
+-      - registed_0_1654680266115517827
+-      - registed_0_1654679448991773658
+diff --git a/waypoint_server/config/routes/ikebe.yaml b/waypoint_server/config/routes/ikebe.yaml
+deleted file mode 100644
+index 0cce978..0000000
+--- a/waypoint_server/config/routes/ikebe.yaml
++++ /dev/null
+@@ -1,68 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 28
+-    ids:
+-      - 3
+-      - registed_0_1654669366167890543
+-      - registed_0_1654669300731099811
+-      - registed_0_1654669396402248484
+-      - registed_0_1654669480210970827
+-      - registed_0_1654669494245372627
+-      - registed_0_1654669567200049608
+-      - registed_0_1654669590257841009
+-      - registed_0_1654669609463978227
+-      - registed_0_1654669615676191105
+-      - registed_0_1654669638518914373
+-      - registed_0_1654669654812791316
+-      - registed_0_1654669665946896530
+-      - registed_0_1654669675133401053
+-      - registed_0_1654669707347946724
+-      - registed_0_1654669724121831504
+-      - registed_0_1654669733784993944
+-      - registed_0_1654669741714210964
+-      - registed_0_1654669746355519044
+-      - registed_0_1654669763546561987
+-      - registed_0_1654669797242082335
+-      - registed_0_1654669804340501745
+-      - registed_0_1654669818105682201
+-      - registed_0_1654669835261336721
+-      - registed_0_1654669862845486558
+-      - registed_0_1654669876095195544
+-      - registed_0_1654669897127066260
+-      - registed_0_1654669914865115935
+-      - registed_0_1654669930178391778
+-      - registed_0_1654669962344030387
+-      - registed_0_1654669941868405670
+-      - registed_0_1654669994500537895
+-      - registed_0_1654670018697705679
+-      - registed_0_1654670036771687234
+-      - registed_0_1654670052870447965
+-      - registed_0_1654670082415190864
+-      - registed_0_1654670124201991979
+-      - registed_0_1654670141055099571
+-      - registed_0_1654670160017230970
+-      - registed_0_1654670172499547819
+-      - registed_0_1654670186962100892
+-      - registed_0_1654670242034446176
+-      - registed_0_1654670270393142042
+-      - registed_0_1654670299375294358
+-      - registed_0_1654670317842570156
+-      - registed_0_1654670353346186638
+-      - registed_0_1654670373163471834
+-      - registed_0_1654670397869541828
+-      - registed_0_1654670407211308379
+-      - registed_0_1654670435235725028
+-      - registed_0_1654670452703945059
+-      - registed_0_1654670475846217420
+-      - registed_0_1654670488366484127
+-      - registed_0_1654670504178748716
+-      - registed_0_1654670515934462840
+-      - registed_0_1654670538773999386
+-      - registed_0_1654670570166101867
+-      - registed_0_1654670583910595313
+-      - registed_0_1654670651032954022
+-      - registed_0_1654670663758334184
+-      - registed_0_1654670704719171948
+-      - registed_0_1654670709612645654
+-      - registed_0_1654670720713578344
+-      - registed_0_1654670735438478031
+diff --git a/waypoint_server/config/routes/open_campus.yaml b/waypoint_server/config/routes/open_campus.yaml
+deleted file mode 100644
+index fd97353..0000000
+--- a/waypoint_server/config/routes/open_campus.yaml
++++ /dev/null
+@@ -1,26 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 1
+-    ids:
+-      - 2
+-      - registed_0_1654680874107441045
+-      - registed_0_1654678645149395562
+-      - registed_0_1654680891866636220
+-      - registed_0_1654678766113269134
+-      - 3
+-      - registed_0_1654679991160651057
+-      - waypoint51
+-      - registed_0_1654680034885180993
+-      - registed_0_1654680234684587600
+-      - registed_0_1654680737700422642
+-      - registed_0_1654680437099194787
+-      - registed_0_1654680413192867465
+-      - registed_0_1654680119611979294
+-      - registed_0_1654680146185245363
+-      - registed_0_1654680196175055549
+-      - registed_0_1654680203859060562
+-      - registed_0_1654680234684587600
+-      - registed_0_1654680248691270905
+-      - registed_0_1654680337089261021
+-      - registed_0_1654680797619788822
+-      - registed_0_1654680874107441045
+diff --git a/waypoint_server/config/routes/test.yaml b/waypoint_server/config/routes/test.yaml
+deleted file mode 100644
+index 632b98d..0000000
+--- a/waypoint_server/config/routes/test.yaml
++++ /dev/null
+@@ -1,7 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 1
+-    ids:
+-      - 1
+-      - 2
+-      - 3
+diff --git a/waypoint_server/config/routes/test2.yaml b/waypoint_server/config/routes/test2.yaml
+deleted file mode 100644
+index 23cecba..0000000
+--- a/waypoint_server/config/routes/test2.yaml
++++ /dev/null
+@@ -1,57 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 0 
+-    ids:
+-      - 3
+-      - registed_0_1654679372784500817
+-      - registed_0_1654679394103690754
+-      - registed_0_1654679408482814711
+-      - registed_0_1654679466649837555
+-      - registed_0_1654679473791239070
+-      - registed_0_1654679499612906862
+-      - registed_0_1654679515634512261
+-      - registed_0_1654679541308024516
+-      - registed_0_1654679557543214927
+-      - registed_0_1654679601371606597
+-      - registed_0_1654679614858257698
+-      - registed_0_1654679687394758645
+-      - registed_0_1654679724622743002
+-      - registed_0_1654679737561065550
+-      - registed_0_1654679791750977316
+-      - registed_0_1654679803134053936
+-      - registed_0_1654751630586483021
+-      - registed_0_1654679822231292893
+-      - registed_0_1654679838426043659
+-      - registed_0_1654679980576453040
+-      - registed_0_1654679991160651057
+-      - registed_0_1654680020798277308
+-      - registed_0_1654680034885180993
+-      - registed_0_1654680059267252585
+-      - registed_0_1654680091988909947
+-      - registed_0_1654680119611979294
+-      - registed_0_1654680146185245363
+-      - registed_0_1654680196175055549
+-      - registed_0_1654680203859060562
+-      - registed_0_1654680234684587600
+-      - registed_0_1654680248691270905
+-      - registed_0_1654680337089261021
+-      - registed_0_1654680342545707658
+-      - registed_0_1654680364410831108
+-      - registed_0_1654680378944707163
+-      - registed_0_1654680385580796492
+-      - registed_0_1654680400544928216
+-      - registed_0_1654680413192867465
+-      - registed_0_1654680437099194787
+-      - registed_0_1654680680960191935
+-      - registed_0_1654680737700422642
+-      - registed_0_1654680777189899285
+-      - registed_0_1654680797619788822
+-      - registed_0_1654680819130952632
+-      - registed_0_1654680874107441045
+-      - registed_0_1654680880946657412
+-      - registed_0_1654680891866636220
+-      - registed_0_1654680908553594218
+-      - registed_0_1654680942155303578
+-      - registed_0_1654680967425652377
+-      - registed_0_1654680266115517827
+-      - registed_0_1654679448991773658
+diff --git a/waypoint_server/config/routes/test3.yaml b/waypoint_server/config/routes/test3.yaml
+deleted file mode 100644
+index 8823053..0000000
+--- a/waypoint_server/config/routes/test3.yaml
++++ /dev/null
+@@ -1,8 +0,0 @@
+-waypoint_server:
+-  route:
+-    count_of_skip_ids: 0
+-    ids:
+-      - 3
+-      - registed_0_91705000000
+-      - registed_0_95904000000
+-      - registed_0_103573000000
+diff --git a/waypoint_server/config/waypoint_server.yaml b/waypoint_server/config/waypoint_server.yaml
+index 5ffd8d6..9396cf6 100644
+--- a/waypoint_server/config/waypoint_server.yaml
++++ b/waypoint_server/config/waypoint_server.yaml
+@@ -3,16 +3,14 @@ is_reached_goal_topic: waypoint/is_reached
+ regist_goal_pose_topic: waypoint/regist_pose
+ regist_goal_point_topic: waypoint/regist_point
+ visualize_waypoints_topic: waypoints
+-robot_base_frame: base_link
++robot_base_frame: base_footprint
+ global_frame: map
+-goal_publish_frequency: 0.5
+-goal_check_frequency: 1.0
++goal_publish_frequency: 0.1 #0.5
++goal_check_frequency: 1.0 #1.0
+ default_goal_radius: 1.0
+-# waypoints_file: $(find waypoint_server)/config/waypoints/20220625_tsuda_ch.yaml
+-waypoints_file: $(find waypoint_server)/config/waypoints/test3.yaml
+-#waypoints_file: $(find waypoint_server)/config/waypoints/open_campus.yaml
+-#route_file: $(find waypoint_server)/config/routes/20220625_tsuda_ch.yaml
+-# route_file: $(find waypoint_server)/config/routes/open_campus.yaml
+-route_file: $(find waypoint_server)/config/routes/test3.yaml
++
++waypoints_file: $(find waypoint_server)/config/waypoints/willow.yaml
++route_file: $(find waypoint_server)/config/routes/willow.yaml
++
+ enable_loop: true
+ debug: false
+diff --git a/waypoint_server/config/waypoints/20220625_tsuda_ch.yaml b/waypoint_server/config/waypoints/20220625_tsuda_ch.yaml
+deleted file mode 100644
+index b1439eb..0000000
+--- a/waypoint_server/config/waypoints/20220625_tsuda_ch.yaml
++++ /dev/null
+@@ -1,949 +0,0 @@
+-waypoint_server:
+-  scale: 1
+-  position:
+-    z: 3
+-    y: 2
+-    x: 1
+-  euler_angles:
+-    x: 0
+-    z: 1.57
+-    y: 0
+-  waypoints:
+-    - id: registed_0_1654680413192867465
+-      position:
+-        x: -34.57802
+-        y: -4.197769
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680874107441045
+-      position:
+-        x: -81.38185
+-        y: 45.77346
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678332733196418
+-      position:
+-        x: -50.46973
+-        y: 45.74397
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679295584749315
+-      position:
+-        x: -61.44558
+-        y: -105.7163
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678905214841005
+-      position:
+-        x: -134.3717
+-        y: -101.3527
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678354268406692
+-      position:
+-        x: -52.2177
+-        y: 28.35012
+-        z: -2.999996
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.126895
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654677617925209392
+-      position:
+-        x: -78.00378
+-        y: -75.5325
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680942155303578
+-      position:
+-        x: -135.9642
+-        y: 9.073944
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678682085549452
+-      position:
+-        x: -126.5815
+-        y: 44.96344
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680059267252585
+-      position:
+-        x: -77.68282
+-        y: -4.461304
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -0.2500968
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679322742326305
+-      position:
+-        x: -55.94416
+-        y: -84.07598
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677692212912864
+-      position:
+-        x: -12.86592
+-        y: -48.61102
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680385580796492
+-      position:
+-        x: -37.29045
+-        y: 17.23442
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679466649837555
+-      position:
+-        x: -6.247711
+-        y: -126.3586
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.512286
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -130.0008
+-        y: 44.93561
+-        z: -2.999992
+-      id: registed_0_1654680891866636220
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678871776770209
+-      position:
+-        x: -135.5066
+-        y: -66.32898
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680967425652377
+-      position:
+-        x: -154.2192
+-        y: 8.005814
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -3.129308
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654680819130952632
+-      position:
+-        x: -81.30077
+-        y: 40.02289
+-        z: -3
+-      euler_angles:
+-        x: 6.194429e-08
+-        y: 2.347277e-07
+-        z: 1.522704
+-      properties:
+-        - key: stop
+-          value: true
+-        - key: goal_radius
+-          value: 1.0
+-    - id: registed_0_1654679980576453040
+-      position:
+-        x: -135.4139
+-        y: -52.41275
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680680960191935
+-      position:
+-        x: -77.21559
+-        y: -4.930176
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -3.136832
+-      properties:
+-        - key: stop
+-          value: true
+-    - position:
+-        x: -19.3683
+-        y: -67.53328
+-        z: -2.999996
+-      id: registed_0_1654677659835009143
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679091386560710
+-      position:
+-        x: -106.9481
+-        y: -122.2761
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677703803078328
+-      position:
+-        x: -16.6126
+-        y: -7.165921
+-        z: -2.999985
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678854545217330
+-      position:
+-        x: -135.7965
+-        y: -24.78728
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: 2
+-      position:
+-        x: -1
+-        y: -2
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679499612906862
+-      position:
+-        x: -8.610107
+-        y: -146.0162
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654751630586483021
+-      position:
+-        x: -123.5288
+-        y: -99.33695
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679372784500817
+-      position:
+-        x: -5.278091
+-        y: -88.46864
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680880946657412
+-      position:
+-        x: -105.885
+-        y: 45.8525
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679101563797330
+-      position:
+-        x: -89.07054
+-        y: -130.3339
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680737700422642
+-      position:
+-        x: -82.90231
+-        y: -5.466431
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677673907365289
+-      position:
+-        x: -13.13191
+-        y: -66.19123
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679601371606597
+-      position:
+-        x: -64.44827
+-        y: -130.6098
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677517844426346
+-      position:
+-        x: -135.7387
+-        y: -30.64807
+-        z: -3.000011
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680777189899285
+-      position:
+-        x: -82.8795
+-        y: 11.28696
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677629207839171
+-      position:
+-        x: -27.73608
+-        y: -73.98877
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680337089261021
+-      position:
+-        x: -83.02184
+-        y: 8.112427
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679109649270723
+-      position:
+-        x: -84.25449
+-        y: -122.9144
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679408482814711
+-      position:
+-        x: -7.453735
+-        y: -110.3675
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677648448225500
+-      position:
+-        x: -22.93314
+-        y: -70.27305
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678829967410947
+-      position:
+-        x: -135.924
+-        y: 11.91682
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679473791239070
+-      position:
+-        x: -9.553024
+-        y: -134.9608
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679148843794156
+-      position:
+-        x: -67.1897
+-        y: -121.7816
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: 3
+-      position:
+-        x: -135.9361
+-        y: 9.077896
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.545381
+-      properties:
+-        - key: stop
+-          value: ""
+-      connections:
+-        - 1
+-    - id: registed_0_1654679360050734465
+-      position:
+-        x: -12.97903
+-        y: -83.05695
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680342545707658
+-      position:
+-        x: -81.35818
+-        y: 23.72124
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678645149395562
+-      position:
+-        x: -95.12309
+-        y: 45.88911
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679394103690754
+-      position:
+-        x: -3.728737
+-        y: -107.2158
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677579044214735
+-      position:
+-        x: -113.6861
+-        y: -75.29478
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678923563628537
+-      position:
+-        x: -127.5999
+-        y: -112.3941
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679515634512261
+-      position:
+-        x: -18.94981
+-        y: -150.9349
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679339324142985
+-      position:
+-        x: -24.20214
+-        y: -84.39052
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679541308024516
+-      position:
+-        x: -43.44359
+-        y: -145.6272
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679557543214927
+-      position:
+-        x: -66.28629
+-        y: -139.4469
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -103.0024
+-        y: -85.06761
+-        z: -3.000008
+-      id: registed_0_1654679791750977316
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679614858257698
+-      position:
+-        x: -66.88208
+-        y: -123.3402
+-        z: -2.999998
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 1.816398
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654679687394758645
+-      position:
+-        x: -64.90039
+-        y: -112.0458
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679724622743002
+-      position:
+-        x: -58.86209
+-        y: -98.54523
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679803134053936
+-      position:
+-        x: -116.4681
+-        y: -96.80341
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680248691270905
+-      position:
+-        x: -82.81611
+-        y: -4.105087
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680437099194787
+-      position:
+-        x: -57.83953
+-        y: -5.325573
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680908553594218
+-      position:
+-        x: -136.1568
+-        y: 39.81836
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679737561065550
+-      position:
+-        x: -56.6523
+-        y: -84.43941
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677728318418437
+-      position:
+-        x: -20.61794
+-        y: 47.11896
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679822231292893
+-      position:
+-        x: -131.3998
+-        y: -104.5189
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679838426043659
+-      position:
+-        x: -135.1456
+-        y: -83.24939
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677537510169550
+-      position:
+-        x: -135.1945
+-        y: -74.06363
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680119611979294
+-      position:
+-        x: -26.72119
+-        y: -51.89503
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680196175055549
+-      position:
+-        y: -52.9484
+-        x: -98.60455
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680234684587600
+-      position:
+-        x: -104.9801
+-        y: -4.753021
+-        z: -3.000002
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680797619788822
+-      position:
+-        x: -81.37917
+-        y: 27.02678
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679991160651057
+-      position:
+-        x: -135.751
+-        y: -12.77942
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680203859060562
+-      position:
+-        x: -104.7742
+-        y: -40.92665
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-        - key: goal_radius
+-          value: 1.0
+-    - id: waypoint51
+-      position:
+-        x: -120.593
+-        y: -12.81666
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: 0
+-        z: 0.7570189
+-      properties:
+-        - key: stop
+-          value: ""
+-        - key: goal_radius
+-          value: 0.5
+-    - id: registed_0_1654680034885180993
+-      position:
+-        x: -119.3697
+-        y: -4.506485
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680091988909947
+-      position:
+-        x: -30.26255
+-        y: -5.171225
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680146185245363
+-      position:
+-        x: -62.83673
+-        y: -53.06672
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680364410831108
+-      position:
+-        x: -68.09232
+-        y: 24.57499
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678766113269134
+-      position:
+-        x: -135.9683
+-        y: 38.60364
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654680378944707163
+-      position:
+-        x: -39.47018
+-        y: 24.3355
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680400544928216
+-      position:
+-        x: -35.59295
+-        y: 6.936947
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+diff --git a/waypoint_server/config/waypoints/20220625_tsuda_ch_copy.yaml b/waypoint_server/config/waypoints/20220625_tsuda_ch_copy.yaml
+deleted file mode 100644
+index 2fe2427..0000000
+--- a/waypoint_server/config/waypoints/20220625_tsuda_ch_copy.yaml
++++ /dev/null
+@@ -1,932 +0,0 @@
+-waypoint_server:
+-  position:
+-    z: 3
+-    x: 1
+-    y: 2
+-  scale: 1
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+-  waypoints:
+-    - position:
+-        x: -123.5288
+-        y: -99.33696
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      id: registed_0_1654751630586483021
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678682085549452
+-      position:
+-        x: -126.5815
+-        y: 44.96344
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680059267252585
+-      position:
+-        x: -77.68282
+-        y: -4.461304
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -0.2500967
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678905214841005
+-      position:
+-        x: -134.3717
+-        y: -101.3527
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677648448225500
+-      position:
+-        x: -22.93314
+-        y: -70.27305
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679148843794156
+-      position:
+-        x: -67.1897
+-        y: -121.7816
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      id: registed_0_1654679473791239070
+-      position:
+-        x: -9.552963
+-        y: -134.9608
+-        z: -2.999996
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677617925209392
+-      position:
+-        x: -78.00383
+-        y: -75.53253
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679601371606597
+-      position:
+-        x: -64.44827
+-        y: -130.6098
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677673907365289
+-      position:
+-        x: -13.13191
+-        y: -66.19123
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - position:
+-        x: -135.924
+-        y: 11.91682
+-        z: -3
+-      id: registed_0_1654678829967410947
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680967425652377
+-      position:
+-        x: -154.2192
+-        y: 8.005814
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -3.129308
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654678871776770209
+-      position:
+-        x: -135.5066
+-        y: -66.32898
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680891866636220
+-      position:
+-        x: -130.0008
+-        y: 44.93561
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679295584749315
+-      position:
+-        x: -61.44558
+-        y: -105.7163
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677692212912864
+-      position:
+-        x: -12.86592
+-        y: -48.61102
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680385580796492
+-      position:
+-        x: -37.29045
+-        y: 17.23442
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679322742326305
+-      position:
+-        x: -55.94421
+-        y: -84.07602
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -16.6126
+-        y: -7.165927
+-        z: -2.999985
+-      id: registed_0_1654677703803078328
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678854545217330
+-      position:
+-        x: -135.7965
+-        y: -24.78728
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680342545707658
+-      position:
+-        x: -81.35818
+-        y: 23.72124
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678645149395562
+-      position:
+-        x: -95.12312
+-        y: 45.88914
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679360050734465
+-      position:
+-        x: -12.97904
+-        y: -83.05695
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: 3
+-      position:
+-        x: -135.9361
+-        y: 9.077896
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.545381
+-      connections:
+-        - 1
+-    - position:
+-        x: -6.24765
+-        y: -126.3586
+-        z: -2.999996
+-      id: registed_0_1654679466649837555
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.512286
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677629207839171
+-      position:
+-        x: -27.73608
+-        y: -73.98877
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680337089261021
+-      position:
+-        x: -83.02184
+-        y: 8.112427
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679499612906862
+-      position:
+-        x: -8.610046
+-        y: -146.0162
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680942155303578
+-      position:
+-        x: -135.9642
+-        y: 9.073944
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680880946657412
+-      position:
+-        x: -105.885
+-        y: 45.8525
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679372784500817
+-      position:
+-        x: -5.278091
+-        y: -88.46864
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679109649270723
+-      position:
+-        x: -84.25449
+-        y: -122.9144
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -75.90129
+-        y: 45.64273
+-        z: -3
+-      id: registed_0_1654678354268406692
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.126895
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654679091386560710
+-      position:
+-        x: -106.9481
+-        y: -122.2761
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677659835009143
+-      position:
+-        x: -19.3683
+-        y: -67.53328
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679408482814711
+-      position:
+-        x: -7.453705
+-        y: -110.3675
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679394103690754
+-      position:
+-        x: -3.728737
+-        y: -107.2158
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677579044214735
+-      position:
+-        x: -113.6861
+-        y: -75.29478
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678923563628537
+-      position:
+-        x: -127.5999
+-        y: -112.3941
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679515634512261
+-      position:
+-        x: -18.94981
+-        y: -150.9349
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -24.20214
+-        y: -84.39058
+-        z: -3
+-      id: registed_0_1654679339324142985
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679541308024516
+-      position:
+-        x: -43.44365
+-        y: -145.6272
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679557543214927
+-      position:
+-        x: -66.28629
+-        y: -139.4469
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679791750977316
+-      position:
+-        x: -103.0024
+-        y: -85.06761
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -66.88209
+-        y: -123.3402
+-        z: -2.999998
+-      id: registed_0_1654679614858257698
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 1.816398
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654679687394758645
+-      position:
+-        x: -64.90039
+-        y: -112.0458
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679724622743002
+-      position:
+-        x: -58.86209
+-        y: -98.54527
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679803134053936
+-      position:
+-        x: -116.4681
+-        y: -96.80344
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680248691270905
+-      position:
+-        x: -82.81615
+-        y: -4.10508
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680437099194787
+-      position:
+-        x: -57.83955
+-        y: -5.325565
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680908553594218
+-      position:
+-        x: -136.1568
+-        y: 39.81837
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679737561065550
+-      position:
+-        x: -56.6523
+-        y: -84.43941
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677728318418437
+-      position:
+-        x: -20.61794
+-        y: 47.11896
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679822231292893
+-      position:
+-        x: -131.3998
+-        y: -104.5189
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679838426043659
+-      position:
+-        x: -135.1456
+-        y: -83.24939
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677537510169550
+-      position:
+-        x: -135.1945
+-        y: -74.06366
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680119611979294
+-      position:
+-        x: -26.7212
+-        y: -51.89505
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680196175055549
+-      position:
+-        x: -98.60457
+-        y: -52.94842
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680234684587600
+-      position:
+-        x: -104.6683
+-        y: -4.833649
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680797619788822
+-      position:
+-        x: -81.37921
+-        y: 27.0268
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679991160651057
+-      position:
+-        x: -135.751
+-        y: -12.77942
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680203859060562
+-      position:
+-        x: -105.4986
+-        y: -41.03026
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-        - key: goal_radius
+-          value: 1.0 
+-    - id: registed_0_1654680020798277308
+-      position:
+-        x: -120.6047
+-        y: -12.83688
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680034885180993
+-      position:
+-        x: -119.3697
+-        y: -4.506454
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680091988909947
+-      position:
+-        x: -30.26255
+-        y: -5.17123
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680146185245363
+-      position:
+-        x: -62.83673
+-        y: -53.06672
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680364410831108
+-      position:
+-        x: -68.09233
+-        y: 24.57501
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678766113269134
+-      position:
+-        x: -135.9683
+-        y: 38.6037
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654680378944707163
+-      position:
+-        x: -39.47018
+-        y: 24.3355
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680400544928216
+-      position:
+-        x: -35.59295
+-        y: 6.936962
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678332733196418
+-      position:
+-        x: -50.46974
+-        y: 45.74401
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - position:
+-        x: -81.38185
+-        y: 45.77346
+-        z: -2.999996
+-      id: registed_0_1654680874107441045
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680413192867465
+-      position:
+-        x: -34.57802
+-        y: -4.197769
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680680960191935
+-      position:
+-        x: -77.2156
+-        y: -4.930153
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -3.136832
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654679101563797330
+-      position:
+-        x: -89.07062
+-        y: -130.3339
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -82.90231
+-        y: -5.4664
+-        z: -3
+-      id: registed_0_1654680737700422642
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677517844426346
+-      position:
+-        x: -135.7387
+-        y: -30.64807
+-        z: -3.000011
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680777189899285
+-      position:
+-        x: -82.87952
+-        y: 11.28697
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679980576453040
+-      position:
+-        x: -135.4139
+-        y: -52.41275
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680819130952632
+-      position:
+-        x: -81.30077
+-        y: 40.02293
+-        z: -3
+-      euler_angles:
+-        x: 6.194429e-08
+-        y: 2.347277e-07
+-        z: 1.522704
+-      properties:
+-        - key: stop
+-          value: true
+-        - key: goal_radius
+-          value: 1.0
+diff --git a/waypoint_server/config/waypoints/ikebe.yaml b/waypoint_server/config/waypoints/ikebe.yaml
+deleted file mode 100644
+index bba372b..0000000
+--- a/waypoint_server/config/waypoints/ikebe.yaml
++++ /dev/null
+@@ -1,640 +0,0 @@
+-waypoint_server:
+-  position:
+-    y: 2
+-    x: 1
+-    z: 3
+-  scale: 1
+-  waypoints:
+-    - euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      id: registed_0_1654669962344030387
+-      position:
+-        y: -128.4101
+-        z: -2.999996
+-        x: -9.862892
+-    - id: registed_0_1654670583910595313
+-      position:
+-        x: -16.91225
+-        y: -3.915504
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669941868405670
+-      position:
+-        x: -33.53175
+-        y: -129.3143
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669567200049608
+-      position:
+-        x: -20.00035
+-        y: -175.147
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669862845486558
+-      position:
+-        x: 3.172501
+-        y: -183.4151
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669741714210964
+-      position:
+-        x: 65.26022
+-        y: -150.375
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669818105682201
+-      position:
+-        x: 51.76816
+-        y: -192.4301
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669746355519044
+-      position:
+-        x: 62.64728
+-        y: -157.496
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - position:
+-        x: 64.4397
+-        y: -167.2415
+-        z: -2.999998
+-      id: registed_0_1654669763546561987
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669994500537895
+-      position:
+-        x: -49.45061
+-        y: -143.8996
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669733784993944
+-      position:
+-        x: 63.21872
+-        y: -132.9575
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669797242082335
+-      position:
+-        x: 61.05197
+-        y: -177.2372
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669724121831504
+-      position:
+-        x: 59.67352
+-        y: -128.0307
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654670651032954022
+-      position:
+-        x: -17.62103
+-        y: 2.183468
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669675133401053
+-      position:
+-        x: 47.92323
+-        y: -125.3978
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654670052870447965
+-      position:
+-        x: -70.84628
+-        y: -80.54765
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669665946896530
+-      position:
+-        x: 34.34025
+-        y: -126.1968
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669897127066260
+-      position:
+-        x: 3.087234
+-        y: -168.4473
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669609463978227
+-      position:
+-        x: -13.22816
+-        y: -166.7745
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669835261336721
+-      position:
+-        x: 26.33571
+-        y: -189.0637
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669804340501745
+-      position:
+-        x: 60.95427
+-        y: -186.0296
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669480210970827
+-      position:
+-        x: -60.67663
+-        y: -154.2303
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654670435235725028
+-      position:
+-        x: 25.10304
+-        y: -17.52545
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669615676191105
+-      position:
+-        x: 2.403946
+-        y: -165.4847
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669914865115935
+-      position:
+-        x: 2.311539
+-        y: -161.5246
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: 3
+-      position:
+-        x: -72.22104
+-        y: -37.59875
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.45077
+-      connections:
+-        - 1
+-    - id: registed_0_1654670124201991979
+-      position:
+-        x: -55.59107
+-        y: -57.92203
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670141055099571
+-      position:
+-        x: -54.2696
+-        y: -49.95995
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670018697705679
+-      position:
+-        x: -63.0654
+-        y: -144.3083
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670373163471834
+-      position:
+-        x: -17.16508
+-        y: -33.84614
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670299375294358
+-      position:
+-        x: -38.6542
+-        y: -82.4718
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670036771687234
+-      position:
+-        x: -67.7431
+-        y: -128.2396
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669300731099811
+-      position:
+-        x: -68.20782
+-        y: -121.1933
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669396402248484
+-      position:
+-        x: -66.02343
+-        y: -147.8827
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654670353346186638
+-      position:
+-        x: -16.7507
+-        y: -46.55761
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670397869541828
+-      position:
+-        x: -16.61926
+-        y: -19.4356
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670709612645654
+-      position:
+-        x: -71.8576
+-        y: -9.589523
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669638518914373
+-      position:
+-        x: 4.703705
+-        y: -154.6154
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654670488366484127
+-      position:
+-        x: 30.78047
+-        y: -45.31539
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670504178748716
+-      position:
+-        x: 8.967743
+-        y: -46.85464
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670082415190864
+-      position:
+-        x: -71.4064
+-        y: -58.62823
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670452703945059
+-      position:
+-        x: 28.69923
+-        y: -26.44838
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670720713578344
+-      position:
+-        x: -72.17642
+-        y: -22.36157
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670186962100892
+-      position:
+-        x: 39.00922
+-        y: -95.86329
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670735438478031
+-      position:
+-        x: -72.23166
+-        y: -36.4202
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670317842570156
+-      position:
+-        x: -37.83013
+-        y: -49.33136
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670475846217420
+-      position:
+-        x: 29.62246
+-        y: -34.19228
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670663758334184
+-      position:
+-        x: -46.19643
+-        y: 1.178505
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670570166101867
+-      position:
+-        x: -16.81239
+-        y: -10.50978
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670242034446176
+-      position:
+-        x: 1.275284
+-        y: -97.07652
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670172499547819
+-      position:
+-        x: 34.56581
+-        y: -45.98383
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670515934462840
+-      position:
+-        x: -16.55919
+-        y: -48.18501
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670538773999386
+-      position:
+-        x: -17.31959
+-        y: -30.50461
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670407211308379
+-      position:
+-        x: -7.385767
+-        y: -19.06237
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670270393142042
+-      position:
+-        x: -32.57084
+-        y: -96.67973
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670160017230970
+-      position:
+-        x: -8.829247
+-        y: -47.69799
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654669590257841009
+-      position:
+-        x: -16.55145
+-        y: -169.0162
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669876095195544
+-      position:
+-        x: 5.064423
+-        y: -175.3928
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - position:
+-        x: -70.19321
+-        y: -95.78639
+-        z: -3.000008
+-      id: registed_0_1654669366167890543
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669707347946724
+-      position:
+-        x: 54.3336
+-        y: -124.3109
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669654812791316
+-      position:
+-        x: 11.85194
+-        y: -127.2674
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654669494245372627
+-      position:
+-        x: -56.82536
+-        y: -158.8604
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: 11.02396
+-        y: -127.4267
+-        z: -2.999996
+-      id: registed_0_1654669930178391778
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654670704719171948
+-      position:
+-        x: -66.85715
+-        y: 0.1304321
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+diff --git a/waypoint_server/config/waypoints/open_campus.yaml b/waypoint_server/config/waypoints/open_campus.yaml
+deleted file mode 100644
+index 0d85ca3..0000000
+--- a/waypoint_server/config/waypoints/open_campus.yaml
++++ /dev/null
+@@ -1,95 +0,0 @@
+-waypoint_server:
+-  scale: 1
+-  position:
+-    x: 1
+-    y: 2
+-    z: 3
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+-  waypoints:
+-    - id: registed_goal_3
+-      position:
+-        x: -20.11524
+-        y: -32.84301
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 2.959788
+-    - id: registed_goal_2
+-      position:
+-        x: -2.648848
+-        y: -30.99604
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -2.533017
+-    - id: registed_goal_1
+-      position:
+-        x: -0.27491
+-        y: -18.93001
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.780379
+-    - id: registed_goal_4
+-      position:
+-        x: -27.66374
+-        y: -32.82571
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.079683
+-    - id: registed_goal_0
+-      position:
+-        x: -0.8908886
+-        y: -2.370749
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.833312
+-    - id: 1
+-      position:
+-        x: -2.384186e-07
+-        y: 0
+-        z: 0
+-      euler_angles:
+-        x: -0
+-        y: 0
+-        z: -0
+-      properties:
+-        - key: stop
+-          value: true
+-        - key: goal_radius
+-          value: 5.0
+-      connections:
+-        - 2
+-    - id: 3
+-      position:
+-        x: 4
+-        y: 5
+-        z: 6
+-      euler_angles:
+-        x: -0
+-        y: 0
+-        z: -0
+-      connections:
+-        - 1
+-    - id: 2
+-      position:
+-        x: 0.9999998
+-        y: 1
+-        z: 1
+-      euler_angles:
+-        x: 0.9999996
+-        y: 1
+-        z: 1
+-      properties:
+-        - key: goal_radius
+-          value: 10.0
+diff --git a/waypoint_server/config/waypoints/test.yaml b/waypoint_server/config/waypoints/test.yaml
+deleted file mode 100644
+index 0d85ca3..0000000
+--- a/waypoint_server/config/waypoints/test.yaml
++++ /dev/null
+@@ -1,95 +0,0 @@
+-waypoint_server:
+-  scale: 1
+-  position:
+-    x: 1
+-    y: 2
+-    z: 3
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+-  waypoints:
+-    - id: registed_goal_3
+-      position:
+-        x: -20.11524
+-        y: -32.84301
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 2.959788
+-    - id: registed_goal_2
+-      position:
+-        x: -2.648848
+-        y: -30.99604
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -2.533017
+-    - id: registed_goal_1
+-      position:
+-        x: -0.27491
+-        y: -18.93001
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.780379
+-    - id: registed_goal_4
+-      position:
+-        x: -27.66374
+-        y: -32.82571
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.079683
+-    - id: registed_goal_0
+-      position:
+-        x: -0.8908886
+-        y: -2.370749
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.833312
+-    - id: 1
+-      position:
+-        x: -2.384186e-07
+-        y: 0
+-        z: 0
+-      euler_angles:
+-        x: -0
+-        y: 0
+-        z: -0
+-      properties:
+-        - key: stop
+-          value: true
+-        - key: goal_radius
+-          value: 5.0
+-      connections:
+-        - 2
+-    - id: 3
+-      position:
+-        x: 4
+-        y: 5
+-        z: 6
+-      euler_angles:
+-        x: -0
+-        y: 0
+-        z: -0
+-      connections:
+-        - 1
+-    - id: 2
+-      position:
+-        x: 0.9999998
+-        y: 1
+-        z: 1
+-      euler_angles:
+-        x: 0.9999996
+-        y: 1
+-        z: 1
+-      properties:
+-        - key: goal_radius
+-          value: 10.0
+diff --git a/waypoint_server/config/waypoints/test2.yaml b/waypoint_server/config/waypoints/test2.yaml
+deleted file mode 100644
+index 660d459..0000000
+--- a/waypoint_server/config/waypoints/test2.yaml
++++ /dev/null
+@@ -1,569 +0,0 @@
+-waypoint_server:
+-  position:
+-    z: 3
+-    x: 1
+-    y: 2
+-  scale: 1
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+-  waypoints:
+-    - position:
+-        x: -75.90129
+-        y: 45.64273
+-        z: -3
+-      id: registed_0_1654678354268406692
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.126895
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654679091386560710
+-      position:
+-        x: -106.9481
+-        y: -122.2761
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677659835009143
+-      position:
+-        x: -19.3683
+-        y: -67.53328
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679408482814711
+-      position:
+-        x: -7.453705
+-        y: -110.3675
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679394103690754
+-      position:
+-        x: -3.728737
+-        y: -107.2158
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677579044214735
+-      position:
+-        x: -113.6861
+-        y: -75.29478
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654678923563628537
+-      position:
+-        x: -127.5999
+-        y: -112.3941
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679515634512261
+-      position:
+-        x: -18.94981
+-        y: -150.9349
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -24.20214
+-        y: -84.39058
+-        z: -3
+-      id: registed_0_1654679339324142985
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679541308024516
+-      position:
+-        x: -43.44365
+-        y: -145.6272
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679557543214927
+-      position:
+-        x: -66.28629
+-        y: -139.4469
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679791750977316
+-      position:
+-        x: -103.0024
+-        y: -85.06761
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -66.88209
+-        y: -123.3402
+-        z: -2.999998
+-      id: registed_0_1654679614858257698
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 1.816398
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654679687394758645
+-      position:
+-        x: -64.90039
+-        y: -112.0458
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679724622743002
+-      position:
+-        x: -58.86209
+-        y: -98.54527
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679803134053936
+-      position:
+-        x: -116.4681
+-        y: -96.80344
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680248691270905
+-      position:
+-        x: -82.81615
+-        y: -4.10508
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680437099194787
+-      position:
+-        x: -57.83955
+-        y: -5.325565
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680908553594218
+-      position:
+-        x: -136.1568
+-        y: 39.81837
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679737561065550
+-      position:
+-        x: -56.6523
+-        y: -84.43941
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677728318418437
+-      position:
+-        x: -20.61794
+-        y: 47.11896
+-        z: -3.000008
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654679822231292893
+-      position:
+-        x: -131.3998
+-        y: -104.5189
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679838426043659
+-      position:
+-        x: -135.1456
+-        y: -83.24939
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677537510169550
+-      position:
+-        x: -135.1945
+-        y: -74.06366
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680119611979294
+-      position:
+-        x: -26.7212
+-        y: -51.89505
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680196175055549
+-      position:
+-        x: -98.60457
+-        y: -52.94842
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680234684587600
+-      position:
+-        x: -104.6683
+-        y: -4.833649
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680797619788822
+-      position:
+-        x: -81.37921
+-        y: 27.0268
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679991160651057
+-      position:
+-        x: -135.751
+-        y: -12.77942
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680203859060562
+-      position:
+-        x: -105.4986
+-        y: -41.03026
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680020798277308
+-      position:
+-        x: -120.6047
+-        y: -12.83688
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680034885180993
+-      position:
+-        x: -119.3697
+-        y: -4.506454
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680091988909947
+-      position:
+-        x: -30.26255
+-        y: -5.17123
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680146185245363
+-      position:
+-        x: -62.83673
+-        y: -53.06672
+-        z: -2.999992
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680364410831108
+-      position:
+-        x: -68.09233
+-        y: 24.57501
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678766113269134
+-      position:
+-        x: -135.9683
+-        y: 38.6037
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: false
+-    - id: registed_0_1654680378944707163
+-      position:
+-        x: -39.47018
+-        y: 24.3355
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680400544928216
+-      position:
+-        x: -35.59295
+-        y: 6.936962
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654678332733196418
+-      position:
+-        x: -50.46974
+-        y: 45.74401
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - position:
+-        x: -81.38185
+-        y: 45.77346
+-        z: -2.999996
+-      id: registed_0_1654680874107441045
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680413192867465
+-      position:
+-        x: -34.57802
+-        y: -4.197769
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680680960191935
+-      position:
+-        x: -77.2156
+-        y: -4.930153
+-        z: -2.999998
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -3.136832
+-      properties:
+-        - key: stop
+-          value: true
+-    - id: registed_0_1654679101563797330
+-      position:
+-        x: -89.07062
+-        y: -130.3339
+-        z: -3.000004
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - position:
+-        x: -82.90231
+-        y: -5.4664
+-        z: -3
+-      id: registed_0_1654680737700422642
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654677517844426346
+-      position:
+-        x: -135.7387
+-        y: -30.64807
+-        z: -3.000011
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-    - id: registed_0_1654680777189899285
+-      position:
+-        x: -82.87952
+-        y: 11.28697
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654679980576453040
+-      position:
+-        x: -135.4139
+-        y: -52.41275
+-        z: -2.999996
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-    - id: registed_0_1654680819130952632
+-      position:
+-        x: -81.30077
+-        y: 40.02293
+-        z: -3
+-      euler_angles:
+-        x: 6.194429e-08
+-        y: 2.347277e-07
+-        z: 1.522704
+-      properties:
+-        - key: stop
+-          value: true
+diff --git a/waypoint_server/config/waypoints/test3.yaml b/waypoint_server/config/waypoints/test3.yaml
+deleted file mode 100644
+index 8b75f78..0000000
+--- a/waypoint_server/config/waypoints/test3.yaml
++++ /dev/null
+@@ -1,71 +0,0 @@
+-waypoint_server:
+-  scale: 1
+-  position:
+-    x: 1
+-    y: 2
+-    z: 3
+-  euler_angles:
+-    x: 0
+-    y: 0
+-    z: 1.57
+-  waypoints:
+-    - id: registed_0_95904000000
+-      position:
+-        x: -5.55125
+-        y: -1.662112
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: white
+-          value: false
+-        - key: stop
+-          value: ""
+-    - id: registed_0_103573000000
+-      position:
+-        x: 6.769103
+-        y: -1.773035
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 1.581534
+-      properties:
+-        - key: white
+-          value: false
+-        - key: goal_radius
+-          value: 0.5
+-        - key: stop
+-          value: ""
+-    - id: 3
+-      position:
+-        x: 6.739693
+-        y: 7.870954
+-        z: -3
+-      euler_angles:
+-        x: -0
+-        y: -0
+-        z: 3.039976
+-      properties:
+-        - key: stop
+-          value: ""
+-        - key: white
+-          value: false
+-      connections:
+-        - 1
+-    - id: registed_0_91705000000
+-      position:
+-        x: -5.2988
+-        y: 7.925086
+-        z: -3
+-      euler_angles:
+-        x: 0
+-        y: 0
+-        z: -1.57
+-      properties:
+-        - key: stop
+-          value: ""
+-        - key: white
+-          value: false
+diff --git a/waypoint_server/src/waypoint_server_node.cpp b/waypoint_server/src/waypoint_server_node.cpp
+index 3363e11..ca00a83 100644
+--- a/waypoint_server/src/waypoint_server_node.cpp
++++ b/waypoint_server/src/waypoint_server_node.cpp
+@@ -104,15 +104,16 @@ namespace waypoint_server
+             save_route_service,
+             reset_route_service,
+             switch_cancel_service,
+-            next_waypoint_service,
+-            resume_waypoint_service;
++            next_waypoint_service;
++            
+ 
+         ros::ServiceClient white_line_service,
+             detect_start_service,
+             switch_segmentation_service,
+             stop_service,
+             traffic_service,
+-            clear_costmap_service;
++            clear_costmap_service,
++            resume_waypoint_service;
+         // config_service;
+ 
+         NodeParameters param;
+@@ -151,9 +152,7 @@ namespace waypoint_server
+         bool nextWaypoint(
+             std_srvs::TriggerRequest &request,
+             std_srvs::TriggerResponse &response);
+-        bool resumeWaypoint(
+-            std_srvs::TriggerRequest &request,
+-            std_srvs::TriggerResponse &response);
++        void resumeWaypoint();
+         void Muxselect();
+         void detectstart();
+         void switch_segmentation();
+@@ -349,10 +348,8 @@ namespace waypoint_server
+             "next_waypoint",
+             &Node::nextWaypoint,
+             this);
+-        resume_waypoint_service = private_nh.advertiseService(
+-            "resume_waypoint",
+-            &Node::resumeWaypoint,
+-            this);
++        resume_waypoint_service = private_nh.serviceClient<std_srvs::SetBool>(
++            "/resume_waypoint");
+         white_line_service = private_nh.serviceClient<topic_tools::MuxSelect>(
+             "/mux/select");
+         detect_start_service = private_nh.serviceClient<std_srvs::Trigger>(
+@@ -668,14 +665,12 @@ namespace waypoint_server
+         return true;
+     }
+ 
+-    bool Node::resumeWaypoint(
+-        std_srvs::TriggerRequest &request,
+-        std_srvs::TriggerResponse &response)
++    void Node::resumeWaypoint()
+     {
+         ROS_INFO("Called resumeWaypoint()");
+-        Muxselect();
+-
+-        return true;
++        std_srvs::SetBool data;
++        data.request.data = true;
++        resume_waypoint_service.call(data);
+     }
+ 
+     void Node::ClearCostmapService()
+diff --git a/waypoint_visualization/rviz_config/nav_manager_v3.rviz b/waypoint_visualization/rviz_config/nav_manager_v3.rviz
+index 12198b5..bc006a0 100644
+--- a/waypoint_visualization/rviz_config/nav_manager_v3.rviz
++++ b/waypoint_visualization/rviz_config/nav_manager_v3.rviz
+@@ -4,12 +4,22 @@ Panels:
+     Name: Displays
+     Property Tree Widget:
+       Expanded:
++        - /Global Options1
++        - /LaserScan1
++        - /PoseArray1
++        - /Path1
++        - /Polygon1
++        - /GlobalCostmap1
++        - /LocalCostmap1
++        - /Polygon2
+         - /PointStamped1
++        - /PointCloud22
+         - /PointStamped2
+         - /Path2
++        - /InteractiveMarkers1
+         - /Path3
+       Splitter Ratio: 0.5
+-    Tree Height: 518
++    Tree Height: 1068
+   - Class: rviz/Selection
+     Name: Selection
+   - Class: rviz/Tool Properties
+@@ -25,7 +35,6 @@ Panels:
+     Name: Views
+     Splitter Ratio: 0.5
+   - Class: rviz/Time
+-    Experimental: false
+     Name: Time
+     SyncMode: 0
+     SyncSource: LaserScan
+@@ -78,6 +87,64 @@ Visualization Manager:
+         Expand Link Details: false
+         Expand Tree: false
+         Link Tree Style: Links in Alphabetic Order
++        base_footprint:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        base_link:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        camera_link:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        camera_rgb_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_left_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_optical_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_optical_left_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_optical_right_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_right_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        caster_0:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        hokuyo_link:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        left_wheel:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        right_wheel:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
+       Name: RobotModel
+       Robot Description: robot_description
+       TF Prefix: ""
+@@ -122,6 +189,7 @@ Visualization Manager:
+       Head Length: 0.07000000029802322
+       Head Radius: 0.029999999329447746
+       Name: PoseArray
++      Queue Size: 10
+       Shaft Length: 0.23000000417232513
+       Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+@@ -145,6 +213,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -156,6 +225,7 @@ Visualization Manager:
+       Color: 25; 255; 0
+       Enabled: true
+       Name: Polygon
++      Queue Size: 10
+       Topic: /move_base/global_costmap/obstacle_layer_footprint/footprint_stamped
+       Unreliable: false
+       Value: true
+@@ -184,24 +254,10 @@ Visualization Manager:
+       Color: 25; 255; 0
+       Enabled: true
+       Name: Polygon
++      Queue Size: 10
+       Topic: /move_base/local_costmap/obstacle_layer_footprint/footprint_stamped
+       Unreliable: false
+       Value: true
+-    - Alpha: 1
+-      Axes Length: 1
+-      Axes Radius: 0.10000000149011612
+-      Class: rviz/Pose
+-      Color: 0; 0; 127
+-      Enabled: true
+-      Head Length: 0.30000001192092896
+-      Head Radius: 0.10000000149011612
+-      Name: Pose
+-      Shaft Length: 1
+-      Shaft Radius: 0.05000000074505806
+-      Shape: Arrow
+-      Topic: /move_base_simple/goal
+-      Unreliable: false
+-      Value: true
+     - Alpha: 1
+       Autocompute Intensity Bounds: true
+       Autocompute Value Bounds:
+@@ -236,6 +292,7 @@ Visualization Manager:
+       Enabled: true
+       History Length: 10
+       Name: PointStamped
++      Queue Size: 10
+       Radius: 0.20000000298023224
+       Topic: /target_point
+       Unreliable: false
+@@ -324,38 +381,13 @@ Visualization Manager:
+       Use Fixed Frame: true
+       Use rainbow: true
+       Value: true
+-    - Alpha: 1
+-      Arrow Length: 0.30000001192092896
+-      Axes Length: 0.30000001192092896
+-      Axes Radius: 0.009999999776482582
+-      Class: rviz/PoseArray
+-      Color: 0; 0; 127
+-      Enabled: true
+-      Head Length: 0.07000000029802322
+-      Head Radius: 0.029999999329447746
+-      Name: PoseArray
+-      Shaft Length: 0.23000000417232513
+-      Shaft Radius: 0.009999999776482582
+-      Shape: Arrow (Flat)
+-      Topic: /waypoints
+-      Unreliable: false
+-      Value: true
+-    - Alpha: 0.699999988079071
+-      Class: rviz/Map
+-      Color Scheme: map
+-      Draw Behind: false
+-      Enabled: true
+-      Name: Map
+-      Topic: /map_for_searcharea
+-      Unreliable: false
+-      Use Timestamp: false
+-      Value: true
+     - Alpha: 1
+       Class: rviz/PointStamped
+       Color: 239; 41; 41
+       Enabled: true
+       History Length: 1
+       Name: PointStamped
++      Queue Size: 10
+       Radius: 0.4000000059604645
+       Topic: /filtered_target_point
+       Unreliable: false
+@@ -384,6 +416,7 @@ Visualization Manager:
+       Head Length: 0.30000001192092896
+       Head Radius: 0.10000000149011612
+       Name: PoseWithCovariance
++      Queue Size: 10
+       Shaft Length: 1
+       Shaft Radius: 0.05000000074505806
+       Shape: Arrow
+@@ -407,6 +440,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -430,6 +464,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -453,6 +488,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -469,6 +505,7 @@ Visualization Manager:
+       Head Length: 0.07000000029802322
+       Head Radius: 0.029999999329447746
+       Name: PoseArray
++      Queue Size: 10
+       Shaft Length: 0.23000000417232513
+       Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+@@ -480,7 +517,7 @@ Visualization Manager:
+       Enabled: true
+       Name: InteractiveMarkers
+       Show Axes: false
+-      Show Descriptions: true
++      Show Descriptions: false
+       Show Visual Aids: false
+       Update Topic: /waypoint_manager/waypoint_visualization_node/update
+       Value: true
+@@ -488,7 +525,7 @@ Visualization Manager:
+       Buffer Length: 1
+       Class: rviz/Path
+       Color: 114; 159; 207
+-      Enabled: true
++      Enabled: false
+       Head Diameter: 0.30000001192092896
+       Head Length: 0.20000000298023224
+       Length: 0.30000001192092896
+@@ -501,12 +538,13 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+       Topic: /waypoint_manager/route/path
+       Unreliable: false
+-      Value: true
++      Value: false
+   Enabled: true
+   Global Options:
+     Background Color: 48; 48; 48
+@@ -535,36 +573,36 @@ Visualization Manager:
+   Views:
+     Current:
+       Class: rviz/ThirdPersonFollower
+-      Distance: 112.281005859375
++      Distance: 20.410079956054688
+       Enable Stereo Rendering:
+         Stereo Eye Separation: 0.05999999865889549
+         Stereo Focal Distance: 1
+         Swap Stereo Eyes: false
+         Value: false
++      Field of View: 0.7853981852531433
+       Focal Point:
+-        X: 3.046928644180298
+-        Y: -3.82515811920166
+-        Z: -0.0023246733471751213
++        X: -2.4715776443481445
++        Y: 1.5113098621368408
++        Z: -0.0023570447228848934
+       Focal Shape Fixed Size: false
+       Focal Shape Size: 0.05000000074505806
+       Invert Z Axis: false
+       Name: Current View
+       Near Clip Distance: 0.009999999776482582
+-      Pitch: 0.9797971248626709
++      Pitch: 1.4347964525222778
+       Target Frame: base_link
+-      Value: ThirdPersonFollower (rviz)
+-      Yaw: 3.1635725498199463
++      Yaw: 3.1635687351226807
+     Saved: ~
+ Window Geometry:
+   Displays:
+     collapsed: false
+-  Height: 1023
++  Height: 1883
+   Hide Left Dock: false
+   Hide Right Dock: true
+-  QMainWindow State: 000000ff00000000fd0000000400000000000001b700000364fc0200000009fb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d00000291000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000002200530074006100740065005400720069006700670065007200500061006e0065006c01000002d4000000cd0000004100ffffff000000010000010f00000364fc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d00000364000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004f30000003bfc0100000002fb0000000800540069006d00650100000000000004f3000002eb00fffffffb0000000800540069006d00650100000000000004500000000000000000000003360000036400000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
++  QMainWindow State: 000000ff00000000fd0000000400000000000001b7000006c0fc020000000bfb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d000004b7000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000002200530074006100740065005400720069006700670065007200500061006e0065006c01000002d4000000cd0000000000000000fb000000240053006500740047006f0061006c00520061006400690075007300500061006e0065006c01000004fa000001410000009800fffffffb0000002a0057006100790070006f0069006e0074004f00700065007200610074006f007200500061006e0065006c0100000641000000bc0000006000ffffff000000010000010f00000364fc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d00000364000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004380000003bfc0100000002fb0000000800540069006d0065010000000000000438000003bc00fffffffb0000000800540069006d006501000000000000045000000000000000000000027b000006c000000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+   Selection:
+     collapsed: false
+-  StateTriggerPanel:
++  SetGoalRadiusPanel:
+     collapsed: false
+   Time:
+     collapsed: false
+@@ -572,6 +610,8 @@ Window Geometry:
+     collapsed: false
+   Views:
+     collapsed: true
+-  Width: 1267
+-  X: 67
+-  Y: 27
++  WaypointOperatorPanel:
++    collapsed: false
++  Width: 1080
++  X: 0
++  Y: 9
+diff --git a/waypoint_visualization/rviz_config/nav_manager_v5.rviz b/waypoint_visualization/rviz_config/nav_manager_v5.rviz
+index a93f733..bfa69d7 100644
+--- a/waypoint_visualization/rviz_config/nav_manager_v5.rviz
++++ b/waypoint_visualization/rviz_config/nav_manager_v5.rviz
+@@ -7,9 +7,10 @@ Panels:
+         - /PointStamped1
+         - /PointStamped2
+         - /Path2
++        - /Global Path Plan1
+         - /Path3
+       Splitter Ratio: 0.5
+-    Tree Height: 518
++    Tree Height: 428
+   - Class: rviz/Selection
+     Name: Selection
+   - Class: rviz/Tool Properties
+@@ -25,14 +26,15 @@ Panels:
+     Name: Views
+     Splitter Ratio: 0.5
+   - Class: rviz/Time
+-    Experimental: false
+     Name: Time
+     SyncMode: 0
+-    SyncSource: LaserScan
++    SyncSource: ""
+   - Class: rviz_plugin_goalradius/DialPanel
+     Name: SetGoalRadiusPanel
+   - Class: waypoint_visualization/WaypointOperatorPanel
+     Name: WaypointOperatorPanel
++  - Class: waypoint_visualization/WaypointOperatorPanel
++    Name: WaypointOperatorPanel
+ Preferences:
+   PromptSaveOnExit: true
+ Toolbars:
+@@ -122,6 +124,7 @@ Visualization Manager:
+       Head Length: 0.07000000029802322
+       Head Radius: 0.029999999329447746
+       Name: PoseArray
++      Queue Size: 10
+       Shaft Length: 0.23000000417232513
+       Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+@@ -145,6 +148,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -156,6 +160,7 @@ Visualization Manager:
+       Color: 25; 255; 0
+       Enabled: true
+       Name: Polygon
++      Queue Size: 10
+       Topic: /move_base/global_costmap/obstacle_layer_footprint/footprint_stamped
+       Unreliable: false
+       Value: true
+@@ -184,6 +189,7 @@ Visualization Manager:
+       Color: 25; 255; 0
+       Enabled: true
+       Name: Polygon
++      Queue Size: 10
+       Topic: /move_base/local_costmap/obstacle_layer_footprint/footprint_stamped
+       Unreliable: false
+       Value: true
+@@ -196,6 +202,7 @@ Visualization Manager:
+       Head Length: 0.30000001192092896
+       Head Radius: 0.10000000149011612
+       Name: Pose
++      Queue Size: 10
+       Shaft Length: 1
+       Shaft Radius: 0.05000000074505806
+       Shape: Arrow
+@@ -236,6 +243,7 @@ Visualization Manager:
+       Enabled: true
+       History Length: 10
+       Name: PointStamped
++      Queue Size: 10
+       Radius: 0.20000000298023224
+       Topic: /target_point
+       Unreliable: false
+@@ -334,6 +342,7 @@ Visualization Manager:
+       Head Length: 0.07000000029802322
+       Head Radius: 0.029999999329447746
+       Name: PoseArray
++      Queue Size: 10
+       Shaft Length: 0.23000000417232513
+       Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+@@ -356,6 +365,7 @@ Visualization Manager:
+       Enabled: true
+       History Length: 1
+       Name: PointStamped
++      Queue Size: 10
+       Radius: 0.4000000059604645
+       Topic: /filtered_target_point
+       Unreliable: false
+@@ -384,6 +394,7 @@ Visualization Manager:
+       Head Length: 0.30000001192092896
+       Head Radius: 0.10000000149011612
+       Name: PoseWithCovariance
++      Queue Size: 10
+       Shaft Length: 1
+       Shaft Radius: 0.05000000074505806
+       Shape: Arrow
+@@ -407,6 +418,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -430,6 +442,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -444,8 +457,8 @@ Visualization Manager:
+       Head Diameter: 0.30000001192092896
+       Head Length: 0.20000000298023224
+       Length: 0.30000001192092896
+-      Line Style: Lines
+-      Line Width: 0.029999999329447746
++      Line Style: Billboards
++      Line Width: 0.10000000149011612
+       Name: Global Path Plan
+       Offset:
+         X: 0
+@@ -453,6 +466,7 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+@@ -469,6 +483,7 @@ Visualization Manager:
+       Head Length: 0.07000000029802322
+       Head Radius: 0.029999999329447746
+       Name: PoseArray
++      Queue Size: 10
+       Shaft Length: 0.23000000417232513
+       Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+@@ -488,7 +503,7 @@ Visualization Manager:
+       Buffer Length: 1
+       Class: rviz/Path
+       Color: 114; 159; 207
+-      Enabled: true
++      Enabled: false
+       Head Diameter: 0.30000001192092896
+       Head Length: 0.20000000298023224
+       Length: 0.30000001192092896
+@@ -501,92 +516,126 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
++      Queue Size: 10
+       Radius: 0.029999999329447746
+       Shaft Diameter: 0.10000000149011612
+       Shaft Length: 0.10000000149011612
+       Topic: /waypoint_manager/route/path
+       Unreliable: false
+-      Value: true
++      Value: false
+     - Class: jsk_rviz_plugin/OverlayDiagnostic
+-      stall duration: 5
++      Enabled: true
++      Name: ""
++      Topic: /diagnostics
++      Value: true
+       alpha: 1
+-      size: 140
++      diagnostics namespace: YP-Spur Motor Controller
+       left: 0
++      size: 140
++      stall duration: 5
+       top: 0
+       type: EVA
+-      diagnostics namespace: YP-Spur Motor Controller
+-      Topic: /diagnostics
++    - Class: jsk_rviz_plugin/OverlayDiagnostic
+       Enabled: true
++      Name: ""
++      Topic: /diagnostics
+       Value: true
+-    - Class: jsk_rviz_plugin/OverlayDiagnostic
+-      stall duration: 5
+       alpha: 1
+-      size: 140
++      diagnostics namespace: "ekf_localization_node: odometry/filtered topic status"
+       left: 0
++      size: 140
++      stall duration: 5
+       top: 50
+       type: EVA
+-      diagnostics namespace: "ekf_localization_node: odometry/filtered topic status"
+-      Topic: /diagnostics
++    - Class: jsk_rviz_plugin/OverlayDiagnostic
+       Enabled: true
++      Name: ""
++      Topic: /diagnostics
+       Value: true
+-    - Class: jsk_rviz_plugin/OverlayDiagnostic
+-      stall duration: 5
+       alpha: 1
+-      size: 140
++      diagnostics namespace: "urg_node: Hardware Status"
+       left: 0
++      size: 140
++      stall duration: 5
+       top: 100
+       type: EVA
+-      diagnostics namespace: "urg_node: Hardware Status"
+-      Topic: /diagnostics
++    - Class: jsk_rviz_plugin/OverlayDiagnostic
+       Enabled: true
++      Name: ""
++      Topic: /diagnostics
+       Value: true
+-    - Class: jsk_rviz_plugin/OverlayDiagnostic
+-      stall duration: 5
+       alpha: 1
+-      size: 140
++      diagnostics namespace: "urg_node: Laser Scan topic status"
+       left: 0
++      size: 140
++      stall duration: 5
+       top: 150
+       type: EVA
+-      diagnostics namespace: "urg_node: Laser Scan topic status"
+-      Topic: /diagnostics
++    - Class: jsk_rviz_plugin/OverlayDiagnostic
+       Enabled: true
++      Name: ""
++      Topic: /diagnostics
+       Value: true
+-    - Class: jsk_rviz_plugin/OverlayDiagnostic
+-      stall duration: 5
+       alpha: 1
+-      size: 140
++      diagnostics namespace: "joy_node: Joystick Driver Status"
+       left: 0
++      size: 140
++      stall duration: 5
+       top: 200
+       type: EVA
+-      diagnostics namespace: "joy_node: Joystick Driver Status"
+-      Topic: /diagnostics
+-      Enabled: true
+-      Value: true
+-    - Class: jsk_rviz_plugin/Plotter2D
+-      Topic: /alpha
++    - Buffer length: 100
++      Class: jsk_rviz_plugin/Plotter2D
++      Enabled: false
++      Name: alpha
+       Show Value: true
+-      Buffer length: 100
+-      width: 170
+-      height: 170
+-      left: 170
+-      top: 20
++      Topic: /alpha
++      Value: false
++      auto color change: true
+       auto scale: false
+-      max value: 1
+-      min value: 0
+-      foreground color: 0; 0; 0
+-      foreground alpha: 1
+       background color: 238; 238; 236
+       backround alpha: 1
+-      linewidth: 2
+       border: true
+-      text size: 12
+-      show caption: true
+-      update interval: 0.04
+-      auto color change: true
++      foreground alpha: 1
++      foreground color: 0; 0; 0
++      height: 170
++      left: 170
++      linewidth: 2
+       max color: 255; 0; 0
++      max value: 1
++      min value: 0
++      show caption: true
++      text size: 12
++      top: 20
++      update interval: 0.03999999910593033
++      width: 170
++    - Alpha: 1
++      Autocompute Intensity Bounds: true
++      Autocompute Value Bounds:
++        Max Value: 10
++        Min Value: -10
++        Value: true
++      Axis: Z
++      Channel Name: intensity
++      Class: rviz/PointCloud2
++      Color: 255; 255; 255
++      Color Transformer: Intensity
++      Decay Time: 0
+       Enabled: true
++      Invert Rainbow: false
++      Max Color: 255; 255; 255
++      Min Color: 0; 0; 0
++      Name: PointCloud2
++      Position Transformer: XYZ
++      Queue Size: 10
++      Selectable: true
++      Size (Pixels): 3
++      Size (m): 0.009999999776482582
++      Style: Flat Squares
++      Topic: /move_base/DWAPlannerROS/trajectory_cloud
++      Unreliable: false
++      Use Fixed Frame: true
++      Use rainbow: true
+       Value: true
+-      Name: alpha
+   Enabled: true
+   Global Options:
+     Background Color: 48; 48; 48
+@@ -615,36 +664,36 @@ Visualization Manager:
+   Views:
+     Current:
+       Class: rviz/ThirdPersonFollower
+-      Distance: 112.281005859375
++      Distance: 36.423641204833984
+       Enable Stereo Rendering:
+         Stereo Eye Separation: 0.05999999865889549
+         Stereo Focal Distance: 1
+         Swap Stereo Eyes: false
+         Value: false
++      Field of View: 0.7853981852531433
+       Focal Point:
+-        X: 3.046928644180298
+-        Y: -3.82515811920166
+-        Z: -0.0023246733471751213
++        X: 3.613626003265381
++        Y: 0.22796273231506348
++        Z: 0
+       Focal Shape Fixed Size: false
+       Focal Shape Size: 0.05000000074505806
+       Invert Z Axis: false
+       Name: Current View
+       Near Clip Distance: 0.009999999776482582
+-      Pitch: 0.9797971248626709
++      Pitch: 1.4153976440429688
+       Target Frame: base_link
+-      Value: ThirdPersonFollower (rviz)
+-      Yaw: 3.1635725498199463
++      Yaw: 4.67040491104126
+     Saved: ~
+ Window Geometry:
+   Displays:
+     collapsed: false
+-  Height: 1023
++  Height: 1016
+   Hide Left Dock: false
+   Hide Right Dock: true
+-  QMainWindow State: 000000ff00000000fd0000000400000000000001b700000364fc0200000009fb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d00000291000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000002200530074006100740065005400720069006700670065007200500061006e0065006c01000002d4000000cd0000004100ffffff000000010000010f00000364fc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d00000364000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004f30000003bfc0100000002fb0000000800540069006d00650100000000000004f3000002eb00fffffffb0000000800540069006d00650100000000000004500000000000000000000003360000036400000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
++  QMainWindow State: 000000ff00000000fd0000000400000000000001b70000035dfc020000000cfb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001e000000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d00000237000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000002200530074006100740065005400720069006700670065007200500061006e0065006c01000002d4000000cd0000000000000000fb000000240053006500740047006f0061006c00520061006400690075007300500061006e0065006c010000027a000000ad0000009800fffffffb0000002a0057006100790070006f0069006e0074004f00700065007200610074006f007200500061006e0065006c00000002d4000000600000006000fffffffb0000002a0057006100790070006f0069006e0074004f00700065007200610074006f007200500061006e0065006c010000032d0000006d0000006000ffffff000000010000010f0000035dfc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d0000035d000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004180000003bfc0100000002fb0000000800540069006d0065010000000000000418000003bc00fffffffb0000000800540069006d006501000000000000045000000000000000000000025b0000035d00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+   Selection:
+     collapsed: false
+-  StateTriggerPanel:
++  SetGoalRadiusPanel:
+     collapsed: false
+   Time:
+     collapsed: false
+@@ -652,6 +701,8 @@ Window Geometry:
+     collapsed: false
+   Views:
+     collapsed: true
+-  Width: 1267
+-  X: 67
+-  Y: 27
++  WaypointOperatorPanel:
++    collapsed: false
++  Width: 1048
++  X: 160
++  Y: 507

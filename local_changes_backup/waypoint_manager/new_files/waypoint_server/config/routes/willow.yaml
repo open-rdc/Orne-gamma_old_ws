@@ -1,0 +1,14 @@
+waypoint_server:
+  route:
+    ids:
+      - 3
+      - registed_0_91705000000
+      - registed_0_95904000000
+      - registed_0_1190087000000
+      - registed_0_103573000000
+      - registed_0_1560520000000
+      - registed_0_1579099000000
+      - registed_0_1590526000000
+      - registed_0_1630912000000
+      - registed_0_1648726000000
+    count_of_skip_ids: 0

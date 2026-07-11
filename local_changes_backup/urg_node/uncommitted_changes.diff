@@ -1,0 +1,15 @@
+diff --git a/launch/urg_lidar.launch b/launch/urg_lidar.launch
+index e729ac2..635944e 100644
+--- a/launch/urg_lidar.launch
++++ b/launch/urg_lidar.launch
+@@ -14,8 +14,8 @@
+     <param name="calibrate_time" value="true"/>
+     <param name="publish_intensity" value="false"/>
+     <param name="publish_multiecho" value="false"/>
+-    <param name="angle_min" value="-1.5707963"/>
+-    <param name="angle_max" value="1.5707963"/>
++    <param name="angle_min" value="-0.4"/>
++    <param name="angle_max" value="0.4"/>
+   </node>
+ 
+ </launch>

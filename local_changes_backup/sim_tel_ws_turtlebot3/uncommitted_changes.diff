@@ -1,0 +1,523 @@
+diff --git a/turtlebot3_description/urdf/turtlebot3_waffle_pi.gazebo.xacro b/turtlebot3_description/urdf/turtlebot3_waffle_pi.gazebo.xacro
+index 38132ca..ec395ef 100644
+--- a/turtlebot3_description/urdf/turtlebot3_waffle_pi.gazebo.xacro
++++ b/turtlebot3_description/urdf/turtlebot3_waffle_pi.gazebo.xacro
+@@ -5,7 +5,7 @@
+   <xacro:arg name="imu_visual"    default="false"/>
+ 
+   <gazebo reference="base_link">
+-    <material>Gazebo/DarkGrey</material>
++    <material>Gazebo/Blue</material>
+   </gazebo>
+ 
+   <gazebo reference="wheel_left_link">
+diff --git a/turtlebot3_navigation/launch/amcl.launch b/turtlebot3_navigation/launch/amcl.launch
+index 972efe1..e3d9983 100644
+--- a/turtlebot3_navigation/launch/amcl.launch
++++ b/turtlebot3_navigation/launch/amcl.launch
+@@ -11,8 +11,8 @@
+     <param name="min_particles"             value="500"/>
+     <param name="max_particles"             value="3000"/>
+     <param name="kld_err"                   value="0.02"/>
+-    <param name="update_min_d"              value="0.20"/>
+-    <param name="update_min_a"              value="0.20"/>
++    <param name="update_min_d"              value="-0.20"/>
++    <param name="update_min_a"              value="-0.20"/>
+     <param name="resample_interval"         value="1"/>
+     <param name="transform_tolerance"       value="0.5"/>
+     <param name="recovery_alpha_slow"       value="0.00"/>
+@@ -23,8 +23,8 @@
+     <param name="gui_publish_rate"          value="50.0"/>
+ 
+     <remap from="scan"                      to="$(arg scan_topic)"/>
+-    <param name="laser_max_range"           value="3.5"/>
+-    <param name="laser_max_beams"           value="180"/>
++    <param name="laser_max_range"           value="30"/> <!--3.5 -->
++    <param name="laser_max_beams"           value="270"/> <!--180 -->
+     <param name="laser_z_hit"               value="0.5"/>
+     <param name="laser_z_short"             value="0.05"/>
+     <param name="laser_z_max"               value="0.05"/>
+diff --git a/turtlebot3_navigation/param/dwa_local_planner_params_waffle.yaml b/turtlebot3_navigation/param/dwa_local_planner_params_waffle.yaml
+index 116810f..6673ae1 100644
+--- a/turtlebot3_navigation/param/dwa_local_planner_params_waffle.yaml
++++ b/turtlebot3_navigation/param/dwa_local_planner_params_waffle.yaml
+@@ -1,15 +1,15 @@
+ DWAPlannerROS:
+ 
+ # Robot Configuration Parameters
+-  max_vel_x: 0.40 #0.20
+-  min_vel_x: 0.40 #0.20
++  max_vel_x: 0.20 #0.40
++  min_vel_x: 0.20 #0.40
+ 
+   max_vel_y: 0.0
+   min_vel_y: 0.0
+ 
+ # The velocity when robot is moving in a straight line
+-  max_vel_trans:  0.40 #0.20
+-  min_vel_trans:  0.40 #0.20
++  max_vel_trans:  0.20 #0.40
++  min_vel_trans:  0.20 #0.40
+ 
+   max_vel_theta: 1.82
+   min_vel_theta: 0.9
+diff --git a/turtlebot3_navigation/rviz/turtlebot3_navigation.rviz b/turtlebot3_navigation/rviz/turtlebot3_navigation.rviz
+index 76db97d..06ec29e 100644
+--- a/turtlebot3_navigation/rviz/turtlebot3_navigation.rviz
++++ b/turtlebot3_navigation/rviz/turtlebot3_navigation.rviz
+@@ -4,16 +4,26 @@ Panels:
+     Name: Displays
+     Property Tree Widget:
+       Expanded:
++        - /RobotModel1
+         - /TF1/Frames1
+         - /TF1/Tree1
++        - /LaserScan1
++        - /Image1
++        - /Map1
++        - /Planner Plan1
++        - /Global Map1
+         - /Global Map1/Costmap1
+         - /Global Map1/Planner1
+         - /Local Map1
+         - /Local Map1/Polygon1
+         - /Local Map1/Costmap1
+         - /Local Map1/Planner1
++        - /Amcl Particles1
++        - /Goal1
++        - /PieChart1
++        - /InteractiveMarkers1
+       Splitter Ratio: 0.5
+-    Tree Height: 815
++    Tree Height: 1693
+   - Class: rviz/Selection
+     Name: Selection
+   - Class: rviz/Tool Properties
+@@ -21,17 +31,18 @@ Panels:
+       - /2D Pose Estimate1
+       - /2D Nav Goal1
+     Name: Tool Properties
+-    Splitter Ratio: 0.588679016
++    Splitter Ratio: 0.5886790156364441
+   - Class: rviz/Views
+     Expanded:
+       - /Current View1
+     Name: Views
+     Splitter Ratio: 0.5
+   - Class: rviz/Time
+-    Experimental: false
+     Name: Time
+     SyncMode: 0
+-    SyncSource: ""
++    SyncSource: LaserScan
++Preferences:
++  PromptSaveOnExit: true
+ Toolbars:
+   toolButtonStyle: 2
+ Visualization Manager:
+@@ -43,7 +54,7 @@ Visualization Manager:
+       Color: 160; 160; 164
+       Enabled: true
+       Line Style:
+-        Line Width: 0.0299999993
++        Line Width: 0.029999999329447746
+         Value: Lines
+       Name: Grid
+       Normal Cell Count: 0
+@@ -79,7 +90,33 @@ Visualization Manager:
+           Show Axes: false
+           Show Trail: false
+           Value: true
+-        caster_back_link:
++        camera_depth_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_depth_optical_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_link:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        camera_rgb_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        camera_rgb_optical_frame:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++        caster_back_left_link:
++          Alpha: 1
++          Show Axes: false
++          Show Trail: false
++          Value: true
++        caster_back_right_link:
+           Alpha: 1
+           Show Axes: false
+           Show Trail: false
+@@ -109,6 +146,7 @@ Visualization Manager:
+       Frame Timeout: 15
+       Frames:
+         All Enabled: false
++      Marker Alpha: 1
+       Marker Scale: 1
+       Name: TF
+       Show Arrows: true
+@@ -130,24 +168,22 @@ Visualization Manager:
+       Color: 0; 255; 0
+       Color Transformer: FlatColor
+       Decay Time: 0
+-      Enabled: false
++      Enabled: true
+       Invert Rainbow: false
+       Max Color: 255; 255; 255
+-      Max Intensity: 13069
+       Min Color: 0; 0; 0
+-      Min Intensity: 28
+       Name: LaserScan
+       Position Transformer: XYZ
+       Queue Size: 10
+       Selectable: true
+       Size (Pixels): 3
+-      Size (m): 0.0300000012
++      Size (m): 0.05000000074505806
+       Style: Flat Squares
+       Topic: /scan
+       Unreliable: false
+       Use Fixed Frame: true
+       Use rainbow: true
+-      Value: false
++      Value: true
+     - Class: rviz/Image
+       Enabled: false
+       Image Topic: /raspicam_node/image
+@@ -160,7 +196,7 @@ Visualization Manager:
+       Transport Hint: compressed
+       Unreliable: false
+       Value: false
+-    - Alpha: 0.699999988
++    - Alpha: 0.699999988079071
+       Class: rviz/Map
+       Color Scheme: map
+       Draw Behind: false
+@@ -174,12 +210,12 @@ Visualization Manager:
+       Buffer Length: 1
+       Class: rviz/Path
+       Color: 0; 0; 0
+-      Enabled: true
+-      Head Diameter: 0.300000012
+-      Head Length: 0.200000003
+-      Length: 0.300000012
++      Enabled: false
++      Head Diameter: 0.30000001192092896
++      Head Length: 0.20000000298023224
++      Length: 0.30000001192092896
+       Line Style: Lines
+-      Line Width: 0.0299999993
++      Line Width: 0.029999999329447746
+       Name: Planner Plan
+       Offset:
+         X: 0
+@@ -187,34 +223,35 @@ Visualization Manager:
+         Z: 0
+       Pose Color: 255; 85; 255
+       Pose Style: None
+-      Radius: 0.0299999993
+-      Shaft Diameter: 0.100000001
+-      Shaft Length: 0.100000001
++      Queue Size: 10
++      Radius: 0.029999999329447746
++      Shaft Diameter: 0.10000000149011612
++      Shaft Length: 0.10000000149011612
+       Topic: /move_base/NavfnROS/plan
+       Unreliable: false
+-      Value: true
++      Value: false
+     - Class: rviz/Group
+       Displays:
+-        - Alpha: 0.699999988
++        - Alpha: 0.699999988079071
+           Class: rviz/Map
+           Color Scheme: costmap
+           Draw Behind: true
+-          Enabled: true
++          Enabled: false
+           Name: Costmap
+           Topic: /move_base/global_costmap/costmap
+           Unreliable: false
+           Use Timestamp: false
+-          Value: true
++          Value: false
+         - Alpha: 1
+           Buffer Length: 1
+           Class: rviz/Path
+           Color: 255; 0; 0
+           Enabled: true
+-          Head Diameter: 0.300000012
+-          Head Length: 0.200000003
+-          Length: 0.300000012
++          Head Diameter: 0.30000001192092896
++          Head Length: 0.20000000298023224
++          Length: 0.30000001192092896
+           Line Style: Lines
+-          Line Width: 0.0299999993
++          Line Width: 0.029999999329447746
+           Name: Planner
+           Offset:
+             X: 0
+@@ -222,44 +259,46 @@ Visualization Manager:
+             Z: 0
+           Pose Color: 255; 85; 255
+           Pose Style: None
+-          Radius: 0.0299999993
+-          Shaft Diameter: 0.100000001
+-          Shaft Length: 0.100000001
++          Queue Size: 10
++          Radius: 0.029999999329447746
++          Shaft Diameter: 0.10000000149011612
++          Shaft Length: 0.10000000149011612
+           Topic: /move_base/DWAPlannerROS/global_plan
+           Unreliable: false
+           Value: true
+-      Enabled: false
++      Enabled: true
+       Name: Global Map
+     - Class: rviz/Group
+       Displays:
+         - Alpha: 1
+           Class: rviz/Polygon
+           Color: 0; 0; 0
+-          Enabled: true
++          Enabled: false
+           Name: Polygon
++          Queue Size: 10
+           Topic: /move_base/local_costmap/footprint
+           Unreliable: false
+-          Value: true
+-        - Alpha: 0.699999988
++          Value: false
++        - Alpha: 0.699999988079071
+           Class: rviz/Map
+           Color Scheme: costmap
+           Draw Behind: false
+-          Enabled: true
++          Enabled: false
+           Name: Costmap
+           Topic: /move_base/local_costmap/costmap
+           Unreliable: false
+           Use Timestamp: false
+-          Value: true
++          Value: false
+         - Alpha: 1
+           Buffer Length: 1
+           Class: rviz/Path
+-          Color: 255; 255; 0
++          Color: 0; 255; 0
+           Enabled: true
+-          Head Diameter: 0.300000012
+-          Head Length: 0.200000003
+-          Length: 0.300000012
+-          Line Style: Lines
+-          Line Width: 0.0299999993
++          Head Diameter: 0.30000001192092896
++          Head Length: 0.20000000298023224
++          Length: 0.30000001192092896
++          Line Style: Billboards
++          Line Width: 0.029999999329447746
+           Name: Planner
+           Offset:
+             X: 0
+@@ -267,45 +306,97 @@ Visualization Manager:
+             Z: 0
+           Pose Color: 255; 85; 255
+           Pose Style: None
+-          Radius: 0.0299999993
+-          Shaft Diameter: 0.100000001
+-          Shaft Length: 0.100000001
++          Queue Size: 10
++          Radius: 0.029999999329447746
++          Shaft Diameter: 0.10000000149011612
++          Shaft Length: 0.10000000149011612
+           Topic: /move_base/DWAPlannerROS/local_plan
+           Unreliable: false
+           Value: true
+-      Enabled: false
++      Enabled: true
+       Name: Local Map
+     - Alpha: 1
+-      Arrow Length: 0.0500000007
+-      Axes Length: 0.300000012
+-      Axes Radius: 0.00999999978
++      Arrow Length: 0.05000000074505806
++      Axes Length: 0.30000001192092896
++      Axes Radius: 0.009999999776482582
+       Class: rviz/PoseArray
+       Color: 0; 192; 0
+       Enabled: true
+-      Head Length: 0.0700000003
+-      Head Radius: 0.0299999993
++      Head Length: 0.07000000029802322
++      Head Radius: 0.029999999329447746
+       Name: Amcl Particles
+-      Shaft Length: 0.230000004
+-      Shaft Radius: 0.00999999978
++      Queue Size: 10
++      Shaft Length: 0.23000000417232513
++      Shaft Radius: 0.009999999776482582
+       Shape: Arrow (Flat)
+       Topic: /particlecloud
+       Unreliable: false
+       Value: true
+     - Alpha: 1
+       Axes Length: 1
+-      Axes Radius: 0.100000001
++      Axes Radius: 0.10000000149011612
+       Class: rviz/Pose
+       Color: 255; 25; 0
+       Enabled: false
+-      Head Length: 0.300000012
+-      Head Radius: 0.100000001
++      Head Length: 0.30000001192092896
++      Head Radius: 0.10000000149011612
+       Name: Goal
++      Queue Size: 10
+       Shaft Length: 0.5
+-      Shaft Radius: 0.0500000007
++      Shaft Radius: 0.05000000074505806
+       Shape: Arrow
+       Topic: /move_base_simple/goal
+       Unreliable: false
+       Value: false
++    - Alpha: 1
++      Arrow Length: 0.30000001192092896
++      Axes Length: 0.30000001192092896
++      Axes Radius: 0.009999999776482582
++      Class: rviz/PoseArray
++      Color: 255; 25; 0
++      Enabled: false
++      Head Length: 0.07000000029802322
++      Head Radius: 0.029999999329447746
++      Name: PoseArray
++      Queue Size: 10
++      Shaft Length: 0.23000000417232513
++      Shaft Radius: 0.009999999776482582
++      Shape: Arrow (Flat)
++      Topic: /particlecloud
++      Unreliable: false
++      Value: false
++    - Class: jsk_rviz_plugin/PieChart
++      Enabled: false
++      Name: PieChart
++      Topic: /pie_vel
++      Value: false
++      auto color change: false
++      background color: 0; 0; 0
++      backround alpha: 0
++      clockwise rotate direction: false
++      foreground alpha: 0.699999988079071
++      foreground alpha 2: 0.4000000059604645
++      foreground color: 25; 255; 240
++      left: 100
++      max color: 255; 0; 0
++      max color change threthold: 0
++      max value: 1
++      med color: 255; 0; 0
++      med color change threthold: 0
++      min value: 0
++      show caption: true
++      size: 200
++      text size: 20
++      top: 100
++    - Class: rviz/InteractiveMarkers
++      Enable Transparency: true
++      Enabled: false
++      Name: InteractiveMarkers
++      Show Axes: false
++      Show Descriptions: false
++      Show Visual Aids: false
++      Update Topic: /waypoint_manager/waypoint_visualization_node/update
++      Value: false
+   Enabled: true
+   Global Options:
+     Background Color: 48; 48; 48
+@@ -319,38 +410,40 @@ Visualization Manager:
+       Hide Inactive Objects: true
+     - Class: rviz/Select
+     - Class: rviz/SetInitialPose
++      Theta std deviation: 0.2617993950843811
+       Topic: /initialpose
++      X std deviation: 0.5
++      Y std deviation: 0.5
+     - Class: rviz/SetGoal
+       Topic: /move_base_simple/goal
+     - Class: rviz/Measure
+   Value: true
+   Views:
+     Current:
+-      Angle: -1.57079637
++      Angle: -1.5799974203109741
+       Class: rviz/TopDownOrtho
+       Enable Stereo Rendering:
+-        Stereo Eye Separation: 0.0599999987
++        Stereo Eye Separation: 0.05999999865889549
+         Stereo Focal Distance: 1
+         Swap Stereo Eyes: false
+         Value: false
+       Invert Z Axis: false
+       Name: Current View
+-      Near Clip Distance: 0.00999999978
+-      Scale: 25.3222046
+-      Target Frame: <Fixed Frame>
+-      Value: TopDownOrtho (rviz)
+-      X: 3.65224981
+-      Y: -3.11325264
++      Near Clip Distance: 0.009999999776482582
++      Scale: 153.17185974121094
++      Target Frame: base_link
++      X: 0.5890260934829712
++      Y: 0.6130319237709045
+     Saved: ~
+ Window Geometry:
+   Displays:
+     collapsed: true
+-  Height: 1028
++  Height: 1883
+   Hide Left Dock: true
+-  Hide Right Dock: true
++  Hide Right Dock: false
+   Image:
+     collapsed: false
+-  QMainWindow State: 000000ff00000000fd00000004000000000000016a000003befc0200000007fb0000001200530065006c0065006300740069006f006e00000001e10000009b0000006100fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c0061007900730000000028000003be000000d700fffffffb0000000a0049006d0061006700650000000317000000cc0000001600fffffffb0000000a0049006d0061006700650000000330000000ce0000000000000000000000010000010f000003a0fc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a005600690065007700730000000043000003a0000000ad00fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004a00000003efc0100000002fb0000000800540069006d00650000000000000004a00000030000fffffffb0000000800540069006d00650100000000000004500000000000000000000003a0000003be00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
++  QMainWindow State: 000000ff00000000fd00000004000000000000016a00000728fc0200000007fb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073000000001600000728000000c900fffffffb0000000a0049006d0061006700650000000672000000cc0000001600fffffffb0000000a0049006d0061006700650000000330000000ce0000000000000000000000010000010f00000728fc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000001600000728000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004a00000003efc0100000002fb0000000800540069006d00650000000000000004a00000041800fffffffb0000000800540069006d00650100000000000004500000000000000000000004380000072800000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730000000000ffffffff0000000000000000
+   Selection:
+     collapsed: false
+   Time:
+@@ -358,7 +451,7 @@ Window Geometry:
+   Tool Properties:
+     collapsed: false
+   Views:
+-    collapsed: true
+-  Width: 928
+-  X: 65
+-  Y: 24
++    collapsed: false
++  Width: 1080
++  X: 0
++  Y: 9
+diff --git a/turtlebot3_teleop/nodes/turtlebot3_teleop_key b/turtlebot3_teleop/nodes/turtlebot3_teleop_key
+index 7ef5d39..fe50785 100755
+--- a/turtlebot3_teleop/nodes/turtlebot3_teleop_key
++++ b/turtlebot3_teleop/nodes/turtlebot3_teleop_key
+@@ -126,7 +126,7 @@ if __name__=="__main__":
+         settings = termios.tcgetattr(sys.stdin)
+ 
+     rospy.init_node('turtlebot3_teleop')
+-    pub = rospy.Publisher('cmd_vel', Twist, queue_size=10)
++    pub = rospy.Publisher('nav_vel', Twist, queue_size=10)
+ 
+     turtlebot3_model = rospy.get_param("model", "burger")
+ 

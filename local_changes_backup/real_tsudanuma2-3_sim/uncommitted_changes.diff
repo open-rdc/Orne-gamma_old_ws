@@ -1,0 +1,23 @@
+diff --git a/world/tsudanuma2-3_v2.3.3.world b/world/tsudanuma2-3_v2.3.3.world
+index 6e5d794..f0b8fd4 100644
+--- a/world/tsudanuma2-3_v2.3.3.world
++++ b/world/tsudanuma2-3_v2.3.3.world
+@@ -221,10 +221,14 @@
+       </light>
+     </state>
+     <gui fullscreen='0'>
+-      <camera name='user_camera'>
+-        <pose>-20.2511 -3.43178 24.4071 0 0.901796 0.416349</pose>
+-        <view_controller>orbit</view_controller>
+-        <projection_type>perspective</projection_type>
++      <camera name="user_camera">
++        <track_visual>
++          <name>mobile_base</name>
++          <static>true</static>
++          <use_model_frame>true</use_model_frame>
++          <xyz>-1 0 5</xyz>
++          <inherit_yaw>true</inherit_yaw>
++        </track_visual>
+       </camera>
+     </gui>
+     <model name='tsudanuma2-3'>

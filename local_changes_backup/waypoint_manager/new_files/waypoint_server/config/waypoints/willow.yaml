@@ -1,0 +1,253 @@
+waypoint_server:
+  scale: 1
+  position:
+    x: 1
+    y: 2
+    z: 3
+  euler_angles:
+    x: 0
+    y: 0
+    z: 1.57
+  waypoints:
+    - id: registed_0_91705000000
+      position:
+        x: -17.42925
+        y: -16.3084
+        z: -2.999996
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: false
+        - key: switch_segmentation_OFF
+          value: ""
+        - key: traffic_sign_ON
+          value: false
+        - key: white
+          value: false
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+    - id: 3
+      position:
+        x: -17.24529
+        y: -7.630789
+        z: -3.000004
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.580345
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: ""
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: false
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+      connections:
+        - 1
+    - id: registed_0_103573000000
+      position:
+        x: -7.611969
+        y: -5.646359
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.8763935
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: ""
+        - key: traffic_sign_ON
+          value: ""
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+        - key: white
+          value: false
+    - id: registed_0_95904000000
+      position:
+        x: -13.78321
+        y: -15.97978
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: false
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: false
+        - key: traffic_sign_ON
+          value: true
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+        - key: white
+          value: false
+    - id: registed_0_1560520000000
+      position:
+        x: -5.955454
+        y: -2.937498
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: false
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: false
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: ""
+        - key: goal_radius
+          value: 0.75
+        - key: stop
+          value: ""
+    - id: registed_0_1579099000000
+      position:
+        x: -5.876616
+        y: 3.452912
+        z: -3.000004
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: false
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: ""
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+    - id: registed_0_1648726000000
+      position:
+        x: -17.00164
+        y: 5.28019
+        z: -2.999992
+      euler_angles:
+        x: 0
+        y: 0
+        z: -3.130826
+      properties:
+        - key: switch_segmentation_ON
+          value: false
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: false
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: ""
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+    - id: registed_0_1590526000000
+      position:
+        x: -8.157694
+        y: 7.223287
+        z: -3.000004
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: ""
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: ""
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+    - id: registed_0_1630912000000
+      position:
+        x: -16.06822
+        y: 7.427457
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""
+        - key: switch_segmentation_OFF
+          value: ""
+        - key: traffic_sign_ON
+          value: ""
+        - key: white
+          value: ""
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 0.75
+    - id: registed_0_1190087000000
+      position:
+        x: -9.740544
+        y: -10.90195
+        z: -3.000004
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57
+      properties:
+        - key: switch_segmentation_ON
+          value: false
+        - key: switch_segmentation_OFF
+          value: false
+        - key: traffic_sign_ON
+          value: ""
+        - key: goal_radius
+          value: 0.75
+        - key: stop
+          value: ""
+        - key: white
+          value: ""
+        - key: traffic_sign_OFF
+          value: ""

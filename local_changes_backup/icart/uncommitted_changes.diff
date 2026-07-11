@@ -1,0 +1,116 @@
+diff --git a/icart_mini_control/config/icart_mini_control.yaml b/icart_mini_control/config/icart_mini_control.yaml
+index 5b376f9..87bf9bf 100644
+--- a/icart_mini_control/config/icart_mini_control.yaml
++++ b/icart_mini_control/config/icart_mini_control.yaml
+@@ -22,7 +22,7 @@ icart_mini:
+     cmd_vel_timeout: 1.0
+ 
+     # Base frame_id
+-    base_frame_id: base_link
++    base_frame_id: base_footprint
+ 
+     # Velocity and acceleration limits
+     # Whenever a min_* is unspecified, default to -max_*
+diff --git a/icart_mini_control/launch/icart_mini_control.launch b/icart_mini_control/launch/icart_mini_control.launch
+index e2d6318..4894db7 100644
+--- a/icart_mini_control/launch/icart_mini_control.launch
++++ b/icart_mini_control/launch/icart_mini_control.launch
+@@ -1,12 +1,15 @@
+ <launch>
+-
+   <!-- Load joint controller configurations from YAML file to parameter server -->
+   <rosparam file="$(find icart_mini_control)/config/icart_mini_control.yaml" command="load"/>
+ 
+   <!-- load the controllers -->
+   <!-- publish /icart_mini/odom and /icart_mini/cmd_vel -->
++  <!-- <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
++    output="screen" args="joint_state_controller">
++  </node> -->
+   <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
+     output="screen" args="icart_mini joint_state_controller">
++    <!-- <remap from="/icart_mini/odom" to="odom" /> -->
+   </node>
+ 
+   <!-- convert joint states to TF transforms for rviz, etc -->
+diff --git a/icart_mini_description/urdf/icart_mini.gazebo b/icart_mini_description/urdf/icart_mini.gazebo
+index a7c7756..fd02e73 100644
+--- a/icart_mini_description/urdf/icart_mini.gazebo
++++ b/icart_mini_description/urdf/icart_mini.gazebo
+@@ -5,6 +5,7 @@
+   <gazebo>
+     <plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">
+       <robotSimType>icart_mini_gazebo/ICartMiniHWSim</robotSimType>
++      <robotBaseFrame>base_footprint</robotBaseFrame>
+     </plugin>
+   </gazebo>
+   
+diff --git a/icart_mini_description/urdf/icart_mini.xacro b/icart_mini_description/urdf/icart_mini.xacro
+index 7469be1..4e97bae 100644
+--- a/icart_mini_description/urdf/icart_mini.xacro
++++ b/icart_mini_description/urdf/icart_mini.xacro
+@@ -8,10 +8,19 @@
+   <xacro:include filename="$(find icart_mini_description)/urdf/materials.xacro" />
+   <xacro:include filename="$(find icart_mini_description)/urdf/icart_mini.gazebo"/>
+ 
++  <!--Base Footprint-->
++  <link name="base_footprint" />
++
++  <joint name="base_joint" type="fixed">
++    <origin xyz="0 0 0" />
++    <parent link="base_footprint" />
++    <child link="base_link" />
++  </joint>
++
+   <!-- Base Link -->
+   <link name="base_link">
+     <collision>
+-      <origin xyz="-0.15 0 0.1" rpy="0 0 0"/>
++      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+       <geometry>
+ 	    <box size=".485 .43 .15"/>
+       </geometry>
+@@ -22,11 +31,11 @@
+       <geometry>
+ 	    <box size=".485 .43 .15"/>
+       </geometry>
+-      <material name="orange"/>
++      <!-- <material name="orange"/> -->
+     </visual>
+ 
+     <collision name="collision">
+-      <origin xyz="-0.325 0.0 0.05" rpy="0 1.5707 1.5707"/>
++      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+       <geometry>
+         <cylinder  length="0.03" radius="0.04625"/>
+       </geometry>
+diff --git a/icart_mini_driver/config/elecom_joy.yaml b/icart_mini_driver/config/elecom_joy.yaml
+index 69ffb29..39a7d8b 100644
+--- a/icart_mini_driver/config/elecom_joy.yaml
++++ b/icart_mini_driver/config/elecom_joy.yaml
+@@ -1,9 +1,9 @@
+ axis_linear: 1
+ scale_linear: 0.6
+-scale_linear_turbo: 0.8
++scale_linear_turbo: 1.0
+ 
+ axis_angular: 0
+-scale_angular: 0.9
++scale_angular: 0.5
+ 
+ enable_button: 4  # L1 shoulder button
+ enable_turbo_button: 5  # R1 shoulder button
+diff --git a/icart_mini_driver/launch/icart_mini_drive.launch b/icart_mini_driver/launch/icart_mini_drive.launch
+index a8c2f26..6bd9c7b 100644
+--- a/icart_mini_driver/launch/icart_mini_drive.launch
++++ b/icart_mini_driver/launch/icart_mini_drive.launch
+@@ -16,8 +16,8 @@
+     <remap from="/scan" to="$(arg scan_topic)"/>
+     <param name="frame_id" value="$(arg scan_frame)"/>
+     <param name="publish_multiecho" value="false"/>
+-    <param name="angle_min" value="-1.57"/>
+-    <param name="angle_max" value="1.57"/>
++    <param name="angle_min" value="-2.09"/>
++    <param name="angle_max" value="2.09"/>
+    </node>
+ 
+   <node name="icart_mini_driver_node" pkg="icart_mini_driver" output="screen" type="icart_mini_driver_node"/>

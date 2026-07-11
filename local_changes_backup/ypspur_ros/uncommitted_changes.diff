@@ -1,0 +1,13 @@
+diff --git a/src/ypspur_ros.cpp b/src/ypspur_ros.cpp
+index 9c7abbc..d096b44 100644
+--- a/src/ypspur_ros.cpp
++++ b/src/ypspur_ros.cpp
+@@ -194,7 +194,7 @@ private:
+     cmd_vel_time_ = ros::Time::now();
+     if (control_mode_ == ypspur_ros::ControlMode::VELOCITY)
+     {
+-      YP::YPSpur_vel(msg->linear.x, msg->angular.z);
++      YP::YPSpur_vel(msg->linear.x, -msg->angular.z);
+     }
+   }
+   void cbJoint(const trajectory_msgs::JointTrajectory::ConstPtr& msg)
